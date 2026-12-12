@@ -1,0 +1,13 @@
+{
+  "name": "生命偷取",
+  "icon": "attributeslib:textures/mob_effect/bleeding.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你的$(9)生命偷取$()是你造成的物理伤害中直接加入你生命值的百分比。$(p)通常只有武器提供该属性。"
+    }
+  ]
+}

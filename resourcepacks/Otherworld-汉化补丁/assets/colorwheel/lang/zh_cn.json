@@ -1,0 +1,23 @@
+{
+  "colorwheel.fallback_mode": "降级模式",
+  "colorwheel.fallback_mode.enable": "启用降级模式",
+  "colorwheel.alert.ask_disable": "关闭此警告",
+  "colorwheel.alert.incompatible_pack": "着色器包 %1$s 不兼容",
+  "colorwheel.alert.incompatible_pack.patch_available": "你可以在着色器包菜单中选择 %1$s",
+  "colorwheel.alert.incompatible_pack.ask_fallback_mode": "你可以向着色器包开发者请求对 Colorwheel 的支持。你也可以启用 %1$s 以获得全自动支持。但会出现画面问题，且不会提供全面的支持。",
+  "colorwheel.alert.incompatible_pack.disable": "关闭不兼容着色器包警告",
+  "colorwheel.alert.broken_pack": "当前着色器包包含已损坏的着色器，可能出现画面问题",
+  "colorwheel.alert.broken_pack.disable": "关闭损坏着色器包警告",
+  "command.colorwheel.alert_incompatible_pack.get.on": "不兼容着色器包警告已开启",
+  "command.colorwheel.alert_incompatible_pack.get.off": "不兼容着色器包警告已关闭",
+  "command.colorwheel.alert_incompatible_pack.set.on": "不兼容着色器包警告现已开启",
+  "command.colorwheel.alert_incompatible_pack.set.off": "不兼容着色器包警告现已关闭",
+  "command.colorwheel.alert_broken_pack.get.on": "损坏着色器包警告已开启",
+  "command.colorwheel.alert_broken_pack.get.off": "损坏着色器包警告已关闭",
+  "command.colorwheel.alert_broken_pack.set.on": "损坏着色器包警告现已开启",
+  "command.colorwheel.alert_broken_pack.set.off": "损坏着色器包警告现已关闭",
+  "command.colorwheel.fallback_mode.get.on": "降级模式已开启",
+  "command.colorwheel.fallback_mode.get.off": "降级模式已关闭",
+  "command.colorwheel.fallback_mode.set.on": "降级模式现已开启。此处有恶龙！",
+  "command.colorwheel.fallback_mode.set.off": "降级模式现已关闭"
+}

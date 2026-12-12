@@ -1,0 +1,13 @@
+{
+  "name": "过量治疗",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "拥有$(9)过量治疗$()意味着你造成的物理伤害中有一部分会转化为伤害吸收护盾。与生命偷取不同，过量治疗在你满生命值时也能生效。$(p)该属性只出现在重型武器上。"
+    }
+  ]
+}

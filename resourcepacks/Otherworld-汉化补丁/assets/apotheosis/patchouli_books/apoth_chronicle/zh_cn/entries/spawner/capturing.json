@@ -1,0 +1,19 @@
+{
+  "name": "捕捉",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:spawner/spawner",
+  "flag": "apotheosis:spawner",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "刷怪笼可以通过使用$(9)刷怪蛋$()来改变其生成的实体。$(p)通常这些刷怪蛋无法获得。为此，神化添加了适用于剑的$(9)捕捉$()附魔。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:cow_spawn_egg",
+      "title": "刷怪蛋",
+      "text": "$(9)捕捉$()附魔每级使实体死亡时有 0.4% 的概率掉落自身刷怪蛋。$(p)没有对应刷怪蛋物品的实体（可在 JEI 中查看）无法掉落刷怪蛋。"
+    }
+  ]
+}

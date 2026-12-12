@@ -1,0 +1,44 @@
+{
+  "name": "等级 30 - 60",
+  "icon": "apotheosis:hellshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 45 级",
+      "recipe": "apotheosis:hellshelf",
+      "text": "要达到 45 级，你需要制作一些$(9)下界书架$()，并把它们加入现有的书架中。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 45 级",
+      "recipe": "apotheosis:seashelf",
+      "text": "如果你不喜欢下界，也可以前往海洋，改为制作$(9)海洋书架$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "达到 60 级",
+      "item": "apotheosis:infused_hellshelf",
+      "text": "达到 45 级后，你需要研究$(l:apotheosis:enchanting/table/infusion)灌注附魔$()来升级书架。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "达到 60 级",
+      "item": "apotheosis:infused_seashelf",
+      "text": "再多制作几个你正在使用的那种书架，对它们进行灌注并升级。$(p)这些新书架加上原有的书架，就能让你达到 60 级。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "其他属性",
+      "item": "apotheosis:sightshelf",
+      "text": "你现在有了更好的方法来提升其他属性。$(p)除了下界书架和海洋书架提供的加成之外，你现在还可以制作$(9)视界书架$()来提升$(clues)。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "其他属性",
+      "recipe": "apotheosis:rectifier",
+      "text": "如果你有稳定的紫水晶供应，还可以制作$(9)校准书架$()来进一步提升$(rectification)。"
+    }
+  ]
+}

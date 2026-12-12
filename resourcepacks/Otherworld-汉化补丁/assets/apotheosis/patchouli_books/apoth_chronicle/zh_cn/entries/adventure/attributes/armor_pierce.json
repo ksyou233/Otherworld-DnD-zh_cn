@@ -1,0 +1,13 @@
+{
+  "name": "盔甲穿透",
+  "icon": "attributeslib:textures/mob_effect/sundering.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)盔甲穿透$()让你在攻击时无视目标一定数值的护甲。$(p)溢出的盔甲穿透可以使目标的护甲值变为负数。"
+    }
+  ]
+}

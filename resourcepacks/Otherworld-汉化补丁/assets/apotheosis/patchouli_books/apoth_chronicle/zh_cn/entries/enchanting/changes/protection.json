@@ -1,0 +1,25 @@
+{
+  "name": "保护",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)保护$()不再与保护的分支魔咒互斥。$(p)这意味着你现在可以同时拥有$(9)保护$()和另一种通常互斥的防御类魔咒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "为了平衡这一点，保护类魔咒的效果被略微调整。$(p)要理解其中的原理，需要先了解保护的工作方式，以及一些计算方法。$(p)首先，我们引入“伤害减免（DR）点”的概念，这是一项所有防御类魔咒都会加成的属性。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(9)保护$()魔咒对所有伤害类型各提供 1 点。$(p)专精类魔咒对某一特定类型提供 2 点。$(p)$(9)摔落保护$()对摔落伤害提供 3 点。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在神化中，每点保护提供 2.5% 伤害减免，最高 85%。$(p)在原版中，每点提供 4% 伤害减免，最高 80%。"
+    }
+  ]
+}

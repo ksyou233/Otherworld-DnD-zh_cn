@@ -1,0 +1,17 @@
+{
+  "name": "清道夫",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)清道夫$()是一种用于剑的极品魔咒。$(p)击杀生物时，每级提供 2.5% 的概率将战利品掉落判定两次。$(p)触发时，效果就如同你刚刚击杀了两个相同的实体。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此魔咒对所有实体生效，包括$(8)凋灵$()这样的首领。$(p)它还能与$(9)抢夺$()叠加。"
+    }
+  ]
+}

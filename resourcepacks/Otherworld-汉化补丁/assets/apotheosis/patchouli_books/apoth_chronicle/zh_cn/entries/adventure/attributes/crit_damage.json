@@ -1,0 +1,13 @@
+{
+  "name": "暴击伤害",
+  "icon": "minecraft:netherite_axe",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)暴击伤害$()是你的暴击的伤害乘数。$(p)跳跃暴击也会使用你的暴击伤害数值，而非通常的 1.5 倍乘数。$(p)出现在武器上。"
+    }
+  ]
+}

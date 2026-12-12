@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_50_undead_archers",
+  "name": "无限箭制弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:bow_and_endless_quiver",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:bow_and_endless_quiver"
+      },
+      "text": "这把弓如同附有无限附魔——使用它不需要消耗箭矢。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "保护穿透",
+  "icon": "attributeslib:textures/mob_effect/sundering.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)保护穿透$()让你在攻击时无视目标一定数值的保护点数。$(p)溢出的保护穿透不会使目标的保护点数变为负数。"
+    }
+  ]
+}

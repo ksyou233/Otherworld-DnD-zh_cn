@@ -1,0 +1,16 @@
+{
+  "name": "竹子",
+  "icon": "minecraft:bamboo",
+  "category": "apotheosis:garden/garden",
+  "flag": "apotheosis:garden",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "竹子现在最高可以长到 32 格。$(p)不过竹子的生长有些古怪，所以并不总是恰好达到这个高度。$(p)该数值可配置，因此根据整合包的不同，可能会略高（或略低）。"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "minecraft:bamboo": 0
+  }
+}

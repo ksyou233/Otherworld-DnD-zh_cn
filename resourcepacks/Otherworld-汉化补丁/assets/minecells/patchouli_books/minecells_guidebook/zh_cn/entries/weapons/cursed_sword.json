@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_conjunctivius",
+  "name": "诅咒之刃",
+  "category": "minecells:weapons",
+  "icon": "minecells:cursed_sword",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:cursed_sword"
+      },
+      "text": "诅咒之刃是一把极为强大的武器，但它的力量是有代价的。<br><br>若在手持它时被击中，你会立即死亡，无论你有多少生命值，也无论这一击原本只会造成多小的伤害。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "入侵首领",
+  "icon": "minecraft:beacon",
+  "category": "apotheosis:adventure/bosses",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "奇怪的声响、一段古怪的讯息，以及天空中一道巨大的光柱……$(p)种种迹象都表明，一位首领正在入侵你的世界。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "与在地牢中遇到的首领不同，入侵首领有小概率出现在生物通常能生成的地表。$(p)它们的到来会伴随一声巨响、一条状态讯息，以及从其生成点短暂散发的信标光柱。"
+    }
+  ]
+}

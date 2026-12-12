@@ -1,0 +1,17 @@
+{
+  "name": "盔甲韧性",
+  "icon": "minecraft:netherite_chestplate",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)盔甲韧性$()是一项降低来袭护甲削减效果强度的属性。$(p)通常由盔甲物品或盾牌提供。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每点盔甲韧性使盔甲穿透和盔甲撕裂的效力降低 2%，最多降低 60%。$(p)这一机制为神化独有。在原版 Minecraft 中，盔甲韧性参与伤害减免。"
+    }
+  ]
+}

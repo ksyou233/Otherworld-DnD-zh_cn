@@ -1,0 +1,17 @@
+{
+  "name": "防御反击",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)防御反击$()是一种盾牌魔咒。$(p)它使所有被格挡的攻击将一部分伤害返还给攻击者。$(p)具体来说，被格挡伤害的 15% 会被反弹回去。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "反弹的伤害会转化为魔法伤害。$(p)足够高等级的$(9)防御反击$()会造成比原本更高的伤害。"
+    }
+  ]
+}

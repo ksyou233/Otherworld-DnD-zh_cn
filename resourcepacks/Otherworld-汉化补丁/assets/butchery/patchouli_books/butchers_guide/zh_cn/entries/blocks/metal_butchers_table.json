@@ -1,0 +1,20 @@
+{
+  "name": "金属屠宰台",
+  "icon": "butchery:metal_butchers_table",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:metal_butchers_table",
+      "link_recipe": true,
+      "title": "金属屠宰台",
+      "text": "金属屠宰台与木质屠宰台相似，是一种方块，可将放完血的尸体放在上面屠宰。屠宰尸体并不需要屠宰台。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:metalbutcherstablerecipe"
+    }
+  ]
+}

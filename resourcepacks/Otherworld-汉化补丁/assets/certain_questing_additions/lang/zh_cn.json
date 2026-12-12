@@ -1,0 +1,14 @@
+{
+  "certain_questing_additions": "特定任务附加",
+  "certain_questing_additions.animations": "特定动画的设置",
+  "certain_questing_additions.animations.quest_hover": "悬停于任务时的动画",
+  "certain_questing_additions.animations.panel_button_hover": "悬停于面板按钮时的动画",
+  "certain_questing_additions.animations.panel_animation": "任务面板出现动画",
+  "certain_questing_additions.animations.smooth_scrolling": "任务面板的平滑放大与缩小",
+  "certain_questing_additions.animations.smooth_chapter_panel": "章节面板的平滑展开动画",
+  "certain_questing_additions.appearance": "外观设置",
+  "certain_questing_additions.appearance.smooth_animations": "使用缓动函数的平滑动画",
+  "certain_questing_additions.appearance.shader_background": "任务界面的着色器背景",
+  "certain_questing_additions.appearance.button_hover_glow_alpha": "按钮悬停辉光不透明度（0-255）",
+  "certain_questing_additions.appearance.quest_hover_glow_alpha": "任务悬停辉光不透明度（0-255）"
+}

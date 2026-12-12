@@ -1,0 +1,17 @@
+{
+  "name": "古代知识",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)古代知识$()药水是一种增益效果。$(p)受其影响时，你击杀生物产生的经验值会成倍增加。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I 级时，经验掉落变为四倍。$(p)II 级时，变为八倍。"
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+	autofocus_id: "359408899CA0A34E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_5_dragons_and_deities"
+	group: "47B0A784051454EE"
+	hide_quest_until_deps_complete: true
+	icon: "irons_spellbooks:fire_upgrade_orb"
+	id: "695F444F3176354D"
+	images: [
+		{
+			height: 10.0d
+			image: "realmrpg_quests:textures/screens/quest_book_bg.png"
+			order: 1
+			rotation: 90.0d
+			width: 18.52112676056338d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 10.0d
+			image: "realmrpg_quests:textures/screens/quest_book_bg.png"
+			order: 1
+			rotation: -90.0d
+			width: 18.52112676056338d
+			x: 0.0d
+			y: -14.0d
+		}
+		{
+			height: 9.0d
+			image: "otherworld:textures/chapter_five_a.png"
+			rotation: 0.0d
+			width: 18.0d
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			height: 10.0d
+			image: "otherworld:textures/chapter_five_b.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 0.0d
+			y: -24.5d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["359408899CA0A34E"]
+			description: [""]
+			icon: "minecraft:dragon_breath"
+			id: "3DB7FC09CF98FA08"
+			subtitle: "余下三块石头分别与 &c火焰&r、&b寒冰&r 与 &e闪电&r 之力相连。\\n\\n传说预示，精通这三门技艺的强大 &d法师&r 早已开始试验——\\n\\n找到这些 &d法师&r 至关重要。"
+			tasks: [{
+				id: "7ACE57FA0C97210F"
+				type: "checkmark"
+			}]
+			title: "创世残片"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3DB7FC09CF98FA08"]
+			id: "015BA9254C10B77B"
+			subtitle: "寻找炽焰术士——那位身裹烈焰的巫师。"
+			tasks: [{
+				entity: "irons_spellbooks:pyromancer"
+				icon: "irons_spellbooks:fire_upgrade_orb"
+				id: "73337633E44C06D6"
+				title: "[等级 12+] 炽焰术士"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["015BA9254C10B77B"]
+			description: [
+				"年幼的龙栖息于地表的小型巢穴（1-3 阶段）"
+				""
+				"年长的龙（4 阶段，极少数为 5 阶段）潜伏于地下洞穴"
+				""
+				"{image:otherworld:textures/fire_dragon.png width:200 height:200 align:center}"
+			]
+			id: "1448B80169CFA171"
+			rewards: [
+				{
+					id: "4AE0FEE4F92D8364"
+					item: {
+						Count: 1
+						id: "traveloptics:fire_echo"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3390AF59171A36D6"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "原始之火的化身。它的心脏燃烧着被束缚的力量。\n\n火龙出没于炎热的生物群系，例如沙漠。"
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				icon: "iceandfire:fire_dragon_heart"
+				id: "31DDEC7396AFCA68"
+				title: "[等级 15-20] 火龙"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1448B80169CFA171"]
+			description: [""]
+			icon: "otherworld:fire_stone"
+			id: "2336FEC5C99EC5CA"
+			rewards: [{
+				id: "7280055E92BD4833"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "对 &c火龙心脏&r 施放 &6极强的火焰法术&r，或让 &6火龙&r 对它 &6喷吐龙息&r。\\n\\n也可以在 &c龙炎锻炉&r 中将心脏与火龙之血融合。"
+			tasks: [{
+				id: "2A11F23F1A3CC979"
+				item: "otherworld:fire_stone"
+				type: "item"
+			}]
+			title: "炼狱之心"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3DB7FC09CF98FA08"]
+			id: "2189546411DF43D9"
+			subtitle: "寻找冰霜术士——那位刺骨寒霜的主宰。"
+			tasks: [{
+				entity: "irons_spellbooks:cryomancer"
+				icon: "irons_spellbooks:ice_upgrade_orb"
+				id: "2E56C2726F51427D"
+				title: "[等级 12+] 冰霜术士"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2189546411DF43D9"]
+			description: [
+				"年幼的龙（1-3 阶段）栖息于地表的小型巢穴"
+				""
+				"年长的龙（4 阶段，极少数为 5 阶段）潜伏于地下洞窟"
+				""
+				"{image:otherworld:textures/ice_dragon.png width:200 height:200 align:center}"
+			]
+			id: "00837AAE6870A33F"
+			rewards: [
+				{
+					id: "2B2A5D4E44B0A032"
+					item: {
+						Count: 1
+						id: "traveloptics:ice_echo"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "19BE135E07B56FA0"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "永恒凛冬将至的预兆。它冰封的心脏缓缓跳动。\n\n栖息于 &b寒冷的生物群系&r。"
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				icon: "iceandfire:ice_dragon_heart"
+				id: "0CC71E7474699E7C"
+				title: "[等级 15-20] 冰龙"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00837AAE6870A33F"]
+			description: [""]
+			icon: "otherworld:ice_stone"
+			id: "3006CEACA0D5ADAF"
+			rewards: [{
+				id: "27BCADAA8F7EDEE6"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "在夜空之下、高空中（Y > 192）将 &b冰龙心脏&r 放到 &9蓝冰&r 上，然后等待。\\n\\n也可以在 &b龙霜锻炉&r 中将心脏与冰龙之血融合。"
+			tasks: [{
+				id: "631409324C20672E"
+				item: "otherworld:ice_stone"
+				type: "item"
+			}]
+			title: "凛冬之心"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3DB7FC09CF98FA08"]
+			id: "3BC8634124F7F8A3"
+			subtitle: "追踪高位唤魔者——那位号令风暴的召唤者。"
+			tasks: [{
+				entity: "irons_spellbooks:archevoker"
+				icon: "irons_spellbooks:lightning_upgrade_orb"
+				id: "48FECF65A627313C"
+				title: "[等级 12+] 高位唤魔者"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3BC8634124F7F8A3"]
+			description: [
+				"年幼的龙栖息于地表的小型巢穴（1-3 阶段）"
+				""
+				"年长的龙（4 阶段，极少数为 5 阶段）潜伏于地下洞穴"
+				""
+				"{image:otherworld:textures/lightning_dragon.png width:200 height:200 align:center}"
+			]
+			id: "5AE948B100CFA36E"
+			rewards: [
+				{
+					id: "79F44722717D2B16"
+					item: {
+						Count: 1
+						id: "traveloptics:lightning_echo"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3A6E8D7F56E76AA9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			subtitle: "利爪生就的风暴之主。它的心脏噼啪作响，翻涌着纯粹的混沌。\n\n栖居于丛林、热带草原与恶地生物群系"
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				icon: "iceandfire:lightning_dragon_heart"
+				id: "36BAAEDE9FEB7500"
+				title: "[等级 15-20] 电龙"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5AE948B100CFA36E"]
+			description: [""]
+			icon: "otherworld:lightning_stone"
+			id: "039F7F32E8C5708F"
+			rewards: [{
+				id: "4CB335B3B8993909"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "将 &e电龙心脏&r 置于 &6避雷针&r 顶端，等待闪电劈落。\\n\\n或在 &e龙霆锻炉&r 中将心脏与电龙之血融合"
+			tasks: [{
+				id: "5C2E7E7D8500C62E"
+				item: "otherworld:lightning_stone"
+				type: "item"
+			}]
+			title: "风暴之心"
+			x: 0.0d
+			y: 3.125d
+		}
+		{
+			dependencies: ["4D0E957C7B25E257"]
+			description: [
+				"一具庞然巨物，据说它一动便能撼动整个世界。"
+				""
+				"深渊祭品由 &3沉沦之城&r 中敌人掉落的物品合成"
+				""
+				"{image:otherworld:textures/abyssal_sacrifice.png width:200 height:100 align:center}"
+				"{image:otherworld:textures/the_leviathan.png width:200 height:150 align:center}"
+			]
+			id: "63B0812F1FE00009"
+			rewards: [{
+				id: "2AC1CFA48E436FF4"
+				type: "xp"
+				xp: 1000
+			}]
+			subtitle: "一只被虚空触碰的生物，沉睡于海洋中的 &3沉沦之城&r&r。\n\n用 &5深渊之眼&r 找到这座城市，然后在 &d深渊祭坛&r 上使用 &5深渊祭品&r 将其召唤。"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				icon: "cataclysm:altar_of_abyss"
+				id: "5600435042A78302"
+				title: "[等级 17] 利维坦"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["63B0812F1FE00009"]
+			description: [
+				""
+				"{image:otherworld:textures/void_compass.png width:200 height:100 align:center}"
+			]
+			icon: "otherworld:void_compass"
+			id: "5456191220B801E3"
+			subtitle: "利维坦掉落的 &5虚空共鸣器&r 应当足够强大，能与荒古要塞建立联系。\\n\\n用 &5虚空共鸣器&r 与 &3回响碎片&r 注入普通指南针，即可合成 &8虚空指南针&r。"
+			tasks: [{
+				id: "04994F5D26B2B986"
+				item: "otherworld:void_compass"
+				type: "item"
+			}]
+			title: "虚空的回响"
+			x: -2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["5456191220B801E3"]
+			description: [""]
+			id: "04226C4F4D58A0D8"
+			subtitle: "跟随虚空指南针，成功寻得荒古要塞。\\n\\n解开其中的谜题以找到 &d传送门房间&r，再用 &3末影之眼&r 开启传送门"
+			tasks: [{
+				icon: "chipped:pillar_lodestone_bricks"
+				id: "7DB211F3AD3EB05C"
+				structure: "integrated_stronghold:stronghold"
+				title: "找到 &2荒古要塞&r"
+				type: "structure"
+			}]
+			title: "&2枢纽节点&r"
+			x: -1.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3A468D975CDA2966"]
+			description: [""]
+			icon: "alshanex_familiars:mysterious_orb"
+			id: "14C57BC5A8B8F1BB"
+			subtitle: "将六块石头分别置于对应的祭坛之上。"
+			tasks: [{
+				advancement: "otherworld:story/elemental_mastery"
+				criterion: ""
+				icon: "alshanex_familiars:mysterious_orb"
+				id: "1C3C00312CD37B42"
+				type: "advancement"
+			}]
+			title: "激活全部 6 座 &d枢纽祭坛&r"
+			x: 1.0d
+			y: -17.5d
+		}
+		{
+			dependencies: ["16288C0F901F73DE"]
+			description: [""]
+			id: "78B754D54F250756"
+			rewards: [{
+				id: "129F540069291D9D"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			subtitle: "最终的道路穿过元素枢纽。\\n\\n这里沉睡着怎样的秘密？"
+			tasks: [{
+				dimension: "otherworld:elemental_nexus"
+				icon: "otherworld:nexus_altar"
+				id: "1F161345CEF315D5"
+				title: "进入 &d末地传送门&r"
+				type: "dimension"
+			}]
+			title: "世界交汇之处"
+			x: 1.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["78B754D54F250756"]
+			description: ["{image:otherworld:textures/returning_knight.png width:150 height:200 align:center}"]
+			id: "3A468D975CDA2966"
+			rewards: [{
+				id: "0AAB85668D768A00"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "一位肃穆的战士立于门槛之前，守护着通往传送门机构之路。"
+			tasks: [{
+				entity: "soulsweapons:returning_knight"
+				icon: {
+					Count: 1
+					id: "soulsweapons:pure_moonlight_greatsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "77FBBD2ADCD7D461"
+				title: "[等级 18] 复仇骑士"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["14C57BC5A8B8F1BB"]
+			description: ["{image:otherworld:textures/moonknight.png width:140 height:220 align:center}"]
+			id: "13A42C7ADBC0CDDC"
+			rewards: [
+				{
+					id: "02204F7D2B86A849"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					auto: "invisible"
+					command: "/gamestage add @s chapter_5 true"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:soul_speed"
+								lvl: 7s
+							}]
+						}
+					}
+					id: "76ED4C1323A306DE"
+					silent: true
+					title: "解锁角色等级 18+"
+					type: "command"
+				}
+				{
+					id: "549261AE86C5B865"
+					item: "legendarysurvivaloverhaul:heart_container"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24226EFDA693A190"
+					table_id: 1011655594418792874L
+					type: "choice"
+				}
+			]
+			size: 1.0d
+			subtitle: "复仇骑士被不稳定的位移能量侵蚀、强化，堵住了通往末地之门的道路。\\n\\n在放置最后一块石头后现身。"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				icon: {
+					Count: 1
+					id: "soulsweapons:moonlight_greatsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "1E4D9D85C3D41A04"
+				title: "[等级 20] 陨落王者"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -19.5d
+		}
+		{
+			description: [
+				"从远古遗魂身上取得的这件器物提到六块强大的石头——它们是本源能量的汇聚点，也是通往一处名为元素枢纽之地的钥匙。&2大地之石&r、&6生命之石&r 与 &5死亡之石&r 便是其中的一半。"
+				""
+				"余下三块石头分别与 &c火焰&r、&b寒冰&r 与 &e闪电&r 之力相连。传说预示，精通这三门技艺的强大法师早已开始试验——这些 &d法师&r 或许掌握更多线索。"
+				""
+				"书中还提到一座隐没的要塞，它与 &5深渊&r 的能量共振。传说中古老的 &3沉沦之城&r 里能找到一根指向这座要塞的长杆，可用它合成通往最后一座要塞的指南针。"
+			]
+			hide_details_until_startable: true
+			hide_text_until_complete: true
+			icon: "minecraft:written_book"
+			id: "359408899CA0A34E"
+			shape: "pentagon"
+			subtitle: "一册载有被遗忘历史残片的古籍。仔细阅读它。"
+			tasks: [{
+				consume_items: false
+				id: "3F103FC2C522ABFA"
+				item: "otherworld:nexus_book"
+				match_nbt: false
+				title: "阅读“枢纽的低语”"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["359408899CA0A34E"]
+			description: ["{image:otherworld:textures/eye_of_abyss.png width:200 height:100 align:center}"]
+			id: "4D0E957C7B25E257"
+			subtitle: "书中提到一座隐没的要塞，与 &5深渊&r 的能量共振；还提到一座 &3古老的水下之城&r，同样回荡着强大的 &5深渊能量&r。\\n\\n用 &5深渊之眼&r 可以找到这座城。"
+			tasks: [{
+				icon: "cataclysm:abyss_eye"
+				id: "64891DD608519CF6"
+				structure: "cataclysm:sunken_city"
+				title: "找到 &3沉沦之城&r"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["04226C4F4D58A0D8"]
+			id: "16288C0F901F73DE"
+			rewards: [{
+				id: "56940FE726927B5A"
+				type: "xp"
+				xp: 500
+			}]
+			subtitle: "这具远古魔像会对传送门的开启作出反应。"
+			tasks: [{
+				entity: "legendary_monsters:ancient_guardian"
+				icon: "legendary_monsters:eye_of_many_ribs"
+				id: "3DFD308B3FBE667A"
+				title: "[等级 15] 荒古守卫者"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+	]
+	title: " &6巨龙 \\& 神祇 &f|&r &7(等级 15+)"
+}

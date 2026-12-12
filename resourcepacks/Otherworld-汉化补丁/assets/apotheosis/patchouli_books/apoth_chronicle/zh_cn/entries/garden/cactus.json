@@ -1,0 +1,16 @@
+{
+  "name": "仙人掌",
+  "icon": "minecraft:cactus",
+  "category": "apotheosis:garden/garden",
+  "flag": "apotheosis:garden",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "仙人掌的最大生长高度已提高到 5。$(p)该数值可配置，因此根据整合包的不同，可能会略高（或略低）。"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "minecraft:cactus": 0
+  }
+}

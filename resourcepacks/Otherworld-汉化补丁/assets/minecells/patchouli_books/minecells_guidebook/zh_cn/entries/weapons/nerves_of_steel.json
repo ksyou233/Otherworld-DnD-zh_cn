@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/fall_from_the_ramparts",
+  "name": "钢铁意志",
+  "category": "minecells:weapons",
+  "icon": "minecells:nerves_of_steel",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:nerves_of_steel"
+      },
+      "text": "这把精致的弓，若在恰当的时机放箭，便会造成暴击伤害。<br><br>拉满弓后，你应在听到提示音的那一刻立即放箭。"
+    }
+  ]
+}

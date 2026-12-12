@@ -1,0 +1,30 @@
+{
+  "name": "独特法术书",
+  "icon": "irons_spellbooks:evoker_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "独特法术书",
+      "text": "独特法术书是某些生物掉落的稀有物品，其中已抄有法术，无法移除或修改。并非每一本法术书都能制造出来——毕竟，这被称作奥术技艺。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "独特强化",
+      "item": "irons_spellbooks:arcane_anvil",
+      "text": "独特法术书中的法术虽被锁定，但仍可强化。在奥术铁砧中，将独特法术书与取自该书的同一法术的更高等级卷轴结合，即可提升该锁定法术的等级。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:evoker_spell_book",
+      "text": "一本满载灾厄村民基础魔法的书，《唤魔者典籍》可由唤魔者或其更强大的施法同族——高位唤魔者掉落。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:necronomicon_spell_book",
+      "text": "一本承载着大量黑暗法术的古书，只能从它的亡灵主人手中夺取。"
+    }
+  ]
+}

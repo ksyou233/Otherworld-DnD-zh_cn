@@ -1,0 +1,17 @@
+{
+  "name": "不可破坏护符",
+  "icon": "minecraft:enchanting_table",
+  "category": "apotheosis:potion/charms",
+  "flag": "&apotheosis:potion,apotheosis:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "通过$(l:apotheosis:enchanting/table/infusion)灌注附魔$()，护符可以变得不可破坏。$(p)这样一来，你就能无限期地保持任何药水效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不可破坏护符的灌注配方相当困难。$(p)你需要对$(l:apotheosis:enchanting/table/stats)附魔属性$()有扎实的理解才能完成它。"
+    }
+  ]
+}

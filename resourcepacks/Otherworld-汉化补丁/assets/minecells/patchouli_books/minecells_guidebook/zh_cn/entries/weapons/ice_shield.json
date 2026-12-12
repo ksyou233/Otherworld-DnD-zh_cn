@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_30_shieldbearers",
+  "name": "寒冰盾",
+  "category": "minecells:weapons",
+  "icon": "minecells:ice_shield",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:ice_shield"
+      },
+      "text": "格挡攻击时，寒冰盾会减速敌人。<br><br>若成功招架，则会将其冻结。"
+    }
+  ]
+}

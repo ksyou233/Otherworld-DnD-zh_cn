@@ -1,0 +1,39 @@
+{
+  "name": "宝石",
+  "icon": "apotheosis:gem",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)宝石$()是凝聚力量的晶体。$(p)镶嵌到词缀物品中时，宝石会提供强大的加成。$(p)宝石在不同物品中可能提供不同的加成，并且可以升级。"
+    },
+    {
+      "title": "稀有度",
+      "type": "patchouli:text",
+      "text": "与词缀物品一样，每颗宝石都有$(l:apotheosis:adventure/affix_loot/rarities)稀有度$()。$(p)仅稀有度本身就决定了宝石的强度，稀有度越高的宝石升级花费越大。$(p)宝石无法升级到远古稀有度以上。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "获取宝石",
+      "text": "宝石可以在箱子战利品中找到，击杀生物时也有小概率掉落。不过，要让宝石掉落，击杀者必须是真正的玩家，不能是机器或其他自动化来源。$(p)首领掉落宝石的概率更高。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "镶嵌宝石",
+      "text": "要将宝石镶嵌到物品中，请在锻造台中将两者结合。$(p)每颗宝石都会标明它可以适用于哪些物品。$(p)有些宝石是$(#C73912)唯一$()的，意味着同一物品中只能镶嵌一颗该宝石。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "摘除宝石",
+      "text": "从物品中摘除宝石曾是一个困难的过程，但一些聪明的炼金术士想出了办法。$(p)他们的笔记详细记载在下一页。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sigil_of_withdrawal",
+      "title": "摘除符石",
+      "text": "在锻造台中将已镶嵌的物品与$(9)摘除符石$()结合，即可从物品中移除已镶嵌的宝石。物品和所有宝石都会返还。"
+    }
+  ]
+}

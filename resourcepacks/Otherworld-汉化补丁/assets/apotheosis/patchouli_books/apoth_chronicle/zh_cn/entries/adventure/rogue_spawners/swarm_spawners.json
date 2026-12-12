@@ -1,0 +1,13 @@
+{
+  "name": "集群刷怪笼",
+  "icon": "minecraft:spider_eye",
+  "category": "apotheosis:adventure/rogue_spawners",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "集群刷怪笼是游荡刷怪笼中一种恶劣的变种，会以极快的速度生成大量生物。$(p)通常它们只能生成较弱的生物，往往是蜘蛛类，因此不至于令人恐惧到无法招架。"
+    }
+  ]
+}

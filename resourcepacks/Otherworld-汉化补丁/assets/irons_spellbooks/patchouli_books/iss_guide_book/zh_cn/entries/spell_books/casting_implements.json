@@ -1,0 +1,34 @@
+{
+  "name": "施法法器",
+  "icon": "irons_spellbooks:graybeard_staff",
+  "category": "irons_spellbooks:root",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "施法法器",
+      "text": "施法法器是一种右键（使用）即可施放当前法术的物品。它们通常还会提供被动增益，让你能专注于法师这一玩法。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:graybeard_staff",
+      "text": "一根简单的木棍，就能让这颗水晶球开始转动。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:artificer_cane",
+      "text": "有时，只需多一点格调，就能让你的施法更进一步。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:ice_staff",
+      "text": "传闻主世界各地散落着一根神秘冰霜魔杖的部件。冰霜术士的塔中或许藏有揭示更多线索的研究。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_staff",
+      "text": "一柄古老的神杖，拥有无与伦比的召唤之力，只能从它的亡灵主人手中夺取。"
+    }
+  ]
+}

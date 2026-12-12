@@ -1,0 +1,13 @@
+{
+  "name": "击退抗性",
+  "icon": "minecraft:shulker_shell",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)击退抗性$()是你抵抗被攻击击退的程度。达到最大值时，你免疫击退。$(p)通常由盔甲或盾牌提供。"
+    }
+  ]
+}

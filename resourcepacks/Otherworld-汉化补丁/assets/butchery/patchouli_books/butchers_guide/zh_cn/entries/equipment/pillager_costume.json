@@ -1,0 +1,16 @@
+{
+  "name": "掠夺者套装",
+  "icon": "butchery:pillager_armor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pillager_armor_chestplate",
+      "link_recipe": true,
+      "title": "掠夺者套装",
+      "text": "掠夺者套装可通过屠宰掠夺者获得，纯属装饰。可与砍刀或剥皮刀一起放入工作台回收。与其他套装不同，掠夺者套装具有特殊能力：能让掠夺者误以为你是同类，从而不会攻击你。但对卫道士和唤魔者无效。"
+    }
+  ]
+}

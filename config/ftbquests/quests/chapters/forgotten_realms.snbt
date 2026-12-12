@@ -1,0 +1,663 @@
+{
+	autofocus_id: "4AEBF52B558D5D23"
+	default_hide_dependency_lines: true
+	default_quest_shape: "diamond"
+	filename: "forgotten_realms"
+	group: "25422B67437A4FD8"
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: "fantasydice:20_sided_emerald_die"
+	id: "1A22AE1A68537AB2"
+	images: [
+		{
+			height: 6.0d
+			image: "otherworld:textures/otherworld.png"
+			order: 5
+			rotation: 0.0d
+			width: 12.0d
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			height: 19.0d
+			image: "otherworld:textures/ftbquestsmain.png"
+			rotation: 0.0d
+			width: 14.25d
+			x: 12.02d
+			y: 6.2d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4AEBF52B558D5D23"]
+			description: [
+				"许久以前，一处在古老废弃要塞中被人遗忘、与世隔绝的 &d虚空&r，被一名渴望征服的玩家打开。这片虚空名为 &d末地&r。"
+				""
+				"在那个世界里，一头 &5巨兽&r 被斩杀，世界一度重归自由；但此举在无人察觉间成了难以想象的混沌的催化剂。传送门就此敞开，各方领域之间的壁垒也随之削弱。"
+				""
+				"沉睡已久、曾被维度裂隙束缚的远古力量感应到这番悸动，开始苏醒。"
+				""
+				"这些力量强大得超乎理解，哪怕最细微的变动也会让混沌的涟漪传遍我们的现实。它们如板块般错动、轰鸣，将我们的领域改造成前所未见的模样。"
+				""
+				"神话与梦魇中的造物、纯粹魔法与元素怒火的化身，都找到了通往此界的路径，如今大肆肆虐。"
+				""
+				"这片领域正等待着它的英雄——那些有勇气踏入未知、有胆魄战胜其中一切挑战的人。"
+				""
+				"这里已不再是你熟悉的那片土地。它是 &a异界&r，由魔法灾变的回响塑成。"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:writable_book"
+			id: "196EFEB67FA2C502"
+			shape: "hexagon"
+			subtitle: "创世传说"
+			tasks: [{
+				id: "31061F07BAAD9C4C"
+				title: "完成！"
+				type: "checkmark"
+			}]
+			title: "裂隙的回响"
+			x: 12.0d
+			y: 11.08d
+		}
+		{
+			dependencies: ["196EFEB67FA2C502"]
+			description: [
+				"打开物品栏中的 &6书籍&r 标签页即可进入 &6资质&r。"
+				""
+				"&6资质&r（如力量、魔法与敏捷）可用 &2经验值（XP）&r 换取。"
+				""
+				"要升级，先点击一项 &6资质&r，再点击 &2&l+&r 消耗一点。"
+				""
+				"所有角色都从 &a角色等级 2&r 开始。每在 &6资质&r 上投入 4 点，你的 &a角色等级&r 提升 &a1&r。"
+				""
+				"______"
+				""
+				""
+				"从 &a等级 5&r 起，你需要推进战役才能继续升级。第 1 章最多可提升至 &a等级 8&r，第 2 章可提升至 &a等级 11&r，依此类推。"
+				""
+				"你&4最多&r只能投入 &680 点资质点&r，对应&a最高角色等级&r为 &a20&r。"
+				""
+				"如果你的种族或职业为某项&6资质&r提供了加成，该资质便可超出 &620&r 的上限，超出幅度与加成相同。 "
+				""
+				"先天加成不计入 80 点总上限。"
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:experience_bottle"
+			id: "5C5561D9E73DCFDB"
+			rewards: [{
+				id: "3081BEAA944D3E0B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "diamond"
+			subtitle: "提升你的角色——属性与等级"
+			tasks: [{
+				id: "3CA107F9A8D4E85F"
+				title: "明白了！"
+				type: "checkmark"
+			}]
+			title: "升级"
+			x: 13.525d
+			y: 9.5d
+		}
+		{
+			dependencies: ["4D3490E4D7C8CB8F"]
+			description: [
+				"旅途中获得的某些装备会带有&d稀有度&r。&d稀有度&r越高的装备，出自&4等级越高的敌人&r。 "
+				""
+				"&a生物等级的颜色&r对应其可能掉落的&d最高装备稀有度&r。"
+				""
+				"生物等级 &8|&r &d装备稀有度&r"
+				"等级 25+ &8|&r &6神话&r-&d远古&r"
+				"等级 20+ &8|&r &5史诗&r-&6神话&r"
+				"等级 15+ &8|&r &9珍贵&r-&5史诗&r"
+				"等级 10+ &8|&r &2罕见&r-&9珍贵&r"
+				"等级 5+  &8|&r &7普通&r-&2罕见&r"
+				"等级 1+  &8|&r &7普通"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "69D50E802B187571"
+			rewards: [{
+				id: "3021A97FEF241471"
+				item: "apotheosis:common_material"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "配得上英雄的兵甲！"
+			tasks: [{
+				advancement: "apotheosis:affix/random"
+				criterion: ""
+				id: "5353D0B053FA95B6"
+				title: "获得你的第一件&d词缀物品&r"
+				type: "advancement"
+			}]
+			title: "可选：独特装备"
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["196EFEB67FA2C502"]
+			description: [
+				"种族、亚种、职业与子职业会以各不相同的方式微妙地改变玩法。 "
+				""
+				"它们各有不同的属性加成，有些还拥有特殊的&d戏法&r、&8黑暗视觉&r或其他独特能力。"
+				""
+				"按下 &bO&r 即可查看角色的全部信息，包括先天能力的快捷键。"
+			]
+			hide_until_deps_complete: true
+			icon: "otherworldorigins:portrait/brass"
+			id: "0C3AD51EB1EC9140"
+			shape: "diamond"
+			subtitle: "角色的背景故事，以及它们带来的影响。"
+			tasks: [{
+				id: "15EE726ECDCD5644"
+				title: "知道了！"
+				type: "checkmark"
+			}]
+			title: "种族与职业"
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["611C362ED54CD0EA"]
+			description: [
+				""
+				""
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:map"
+			id: "3451E9AFF56CA956"
+			rewards: [
+				{
+					count: 2
+					id: "35789112B3ECA791"
+					item: "otherworld:town_portal_scroll"
+					type: "item"
+				}
+				{
+					id: "39D622A9F7FEF990"
+					item: "legendarysurvivaloverhaul:heart_container"
+					type: "item"
+				}
+				{
+					id: "502A06FAE5BB6AF9"
+					item: {
+						Count: 1
+						id: "valoria:codex"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			subtitle: "打开本任务书左侧的标签页，开始第 1 章“往昔岁月的幽魂”。"
+			tasks: [{
+				id: "49E025839A772B4C"
+				type: "checkmark"
+			}]
+			title: "教程结束"
+			x: 12.0d
+			y: 0.98d
+		}
+		{
+			dependencies: ["196EFEB67FA2C502"]
+			description: [
+				"每通过&6资质&r获得 &a4 个角色等级&r，你就有机会选择一项&7专长&r。 "
+				""
+				"&7专长&r是特殊的被动特质，能以独特的方式增强角色的能力。 "
+				""
+				"你最多可以拥有 &75 项专长&r。 "
+				""
+				"变体人类初始额外拥有一项专长，最多可拥有 &76 项&r。 "
+			]
+			hide_text_until_complete: false
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "valoria:leather_gloves"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "038D80C8CF43F75A"
+			rewards: [{
+				id: "4116D6E7867D3292"
+				item: "minecraft:cookie"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "旅途中不断获得的更多角色能力"
+			tasks: [{
+				id: "20647CF3777E90D3"
+				title: "好的！"
+				type: "checkmark"
+			}]
+			title: "专长"
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"038D80C8CF43F75A"
+				"0C3AD51EB1EC9140"
+				"5C5561D9E73DCFDB"
+			]
+			description: [
+				"使用&b起源之球&r可以更换种族与职业，但仅限一次。 "
+				""
+				"更换种族不会影响你的&a角色等级&r；若你的等级已高到足以获得专长，还可重新选择不同的&7专长&r。"
+				""
+				"-------"
+				""
+				"若要重置&6资质&r与&a角色等级&r，可以点击&6资质&r页面上的 &l[重置]&r 按钮。 "
+				""
+				"这样做会消耗 &210 个经验等级&r，但会返还投入资质的一半经验。 "
+			]
+			hide_until_deps_complete: true
+			icon: "origins:orb_of_origin"
+			id: "164E9D8AC896E238"
+			rewards: [{
+				id: "1D79C61520AA6488"
+				item: "origins:orb_of_origin"
+				type: "item"
+			}]
+			subtitle: "更换种族或职业，或重置属性"
+			tasks: [{
+				id: "45AE380D91F75438"
+				title: "值得记住！"
+				type: "checkmark"
+			}]
+			title: "改变主意"
+			x: 12.0d
+			y: 7.8d
+		}
+		{
+			icon: "fantasydice:20_sided_emerald_die"
+			id: "4AEBF52B558D5D23"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "你随时都能回到这里。\\n\\n只需点击物品栏左上角的&6任务书&r。\\n\\n打开这个任务并点击&8勾选标记&r即可继续 "
+			tasks: [{
+				id: "02E7581AA992E75B"
+				title: "知道了！"
+				type: "checkmark"
+			}]
+			title: "欢迎来到&2异界"
+			x: 12.0d
+			y: 12.85d
+		}
+		{
+			dependencies: ["164E9D8AC896E238"]
+			description: [
+				"按下 &bO&r 可查看你的种族、职业、专长与戏法，还能看到其他角色专属的快捷键。"
+				""
+				"按下 &bM&r 打开世界地图。 "
+				""
+				"按下 &bU&r 可查看与编辑路径点，其中包括最近的死亡地点。"
+				""
+				"&b右键点击&r物品可将其拾起；或潜行（&b左 Shift&r）一次性拾取附近所有物品。"
+				""
+				"如果你使用魔法，按下 &bR&r 可打开法术轮盘；否则 &bR&r 通常用于武器能力。"
+			]
+			hide_until_deps_complete: true
+			icon: "chipped:square_light_gray_stained_glass_pane"
+			id: "4D3490E4D7C8CB8F"
+			rewards: [{
+				count: 2
+				id: "4C2F3ED19772D51A"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "读我！"
+			tasks: [{
+				id: "0FE4FBA3E25135BE"
+				title: "知道了！"
+				type: "checkmark"
+			}]
+			title: "基础按键"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"088E3E16F3C9BA0E"
+				"36AD0537D6387B9E"
+				"79EA78D15B5DFDC0"
+			]
+			description: [
+				"首次遇到地牢时，可以借助&6寻路者徽章&r将其&b自动重置一次&r"
+				""
+				"&6寻路者徽章&r必须处于&a激活&r状态，并且在&e进入结构时&r持有或装备着，才会生效。  "
+				""
+				"若玩家正身处结构内部，或最近曾在那里活动，结构将&c不会&r自动重置。 "
+				""
+				"___________________________"
+				""
+				"也可以使用&b挑战宝珠&r再次重置。 "
+				""
+				"&b挑战宝珠&r在使用后&a会&r被消耗。 "
+				""
+				"若结构内部有任何区块已在 FTB 区块地图（物品栏左上角！）中被占领，该结构便无法重置。 "
+				""
+				"___________________________"
+				""
+				"&c并非所有地牢都能重置&r，但大多数重要的地牢都可以！ "
+			]
+			hide_until_deps_complete: true
+			icon: "otherworld:wayfinders_medallion"
+			id: "611C362ED54CD0EA"
+			rewards: [{
+				id: "5A995F2EDFB6714B"
+				item: "otherworld:challenge_orb"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "重温曾经征服的挑战！"
+			tasks: [{
+				id: "35EF7ACB3D65C4CC"
+				item: "otherworld:wayfinders_medallion"
+				title: "合成一个&c寻路者徽章"
+				type: "item"
+			}]
+			title: "副本式地牢"
+			x: 12.0d
+			y: 2.47d
+		}
+		{
+			dependencies: ["643CDE5D0AA55C2A"]
+			description: [
+				"所有武器与盔甲都可以用&9珍宝材料&r和&d宝石粉&r进行&6重铸&r。"
+				""
+				"要获得&9珍宝材料&r，可用&5回收台&r分解带有词缀的装备。 "
+				""
+				"要获得&d宝石粉&r，可让铁砧方块砸落在掉落的&d宝石&r上将其压碎（也可以使用&5回收台&r！）"
+				""
+				"任何人都能使用&9简易重铸台&r，它最多可重铸至&9珍贵&r品质。 "
+				""
+				""
+				"______________________________"
+				""
+				""
+				""
+				"&d宝石切割&r需要&d宝石切割台&r；而要重铸至&5史诗&r或&6神话&r品质，则需要升级后的&6重铸台&r。 "
+				""
+				"这些只有拥有&8幽暗地域传承&r的人，或&a&l已经学会&r建造资质中&b传奇铁匠&r技能的人才能使用。 "
+				""
+				"&d远古重铸&r只有同时拥有&8幽暗地域传承&r &a&l和&r&b传奇铁匠&r技能的人才能进行。"
+			]
+			id: "685E5C005ECEF8F6"
+			rewards: [{
+				id: "716964FC9CA63F06"
+				item: "apotheosis:gem_dust"
+				type: "item"
+			}]
+			subtitle: "强化你现有的装备！"
+			tasks: [
+				{
+					id: "3981E78AF5CBC9B1"
+					item: "apotheosis:simple_reforging_table"
+					title: "合成一个&9简易重铸台&r"
+					type: "item"
+				}
+				{
+					id: "2D9FD307C8FE7747"
+					item: "apotheosis:salvaging_table"
+					title: "合成一个&5回收台&r"
+					type: "item"
+				}
+			]
+			title: "可选：&9重铸&r独特装备"
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4D3490E4D7C8CB8F"]
+			description: ["背包能让你轻松搬运路上遇到的一切。可别弄丢了！"]
+			hide_until_deps_complete: true
+			id: "4BFBBE1C7A6950A6"
+			rewards: [{
+				count: 2
+				id: "6FDA1693726F6F44"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "装得更多！"
+			tasks: [{
+				id: "1DBB696BE352B965"
+				item: "sophisticatedbackpacks:backpack"
+				title: "合成一个&6背包&r"
+				type: "item"
+			}]
+			title: "可选：&e背包&r！"
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4D3490E4D7C8CB8F"]
+			description: [
+				"&a自然生命恢复&r已被禁用，不过&2饥饿值&r消耗得&o明显更慢&r。饥饿（如同干渴）不再与治疗挂钩，只是一项次要需求。"
+				""
+				"要恢复生命值，你可以使用&6绷带&r、&d药水&r、&c生命偷取&r或&e治疗魔法&r，也可以干脆&7睡一觉&r。"
+				""
+				"你还可以使用&4心之容器&r永久提升最大生命值，最多额外获得 20 颗心。 "
+				""
+				"用于合成心之容器的&4碎片&r十分罕见。心之容器也会作为任务奖励发放。 "
+			]
+			hide_until_deps_complete: true
+			icon: "legendarysurvivaloverhaul:heart_container"
+			id: "088E3E16F3C9BA0E"
+			rewards: [
+				{
+					count: 16
+					id: "197D99C56A122352"
+					item: "legendarysurvivaloverhaul:bandage"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7098CC279158AE14"
+					item: "valoria:healing_vial"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "67F72CAA8840ABC5"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:beds"
+					}
+				}
+				title: "合成一张&f床&r"
+				type: "item"
+			}]
+			title: "&4生命值&r与&a恢复&r"
+			x: 12.0d
+			y: 3.98d
+		}
+		{
+			dependencies: ["4D3490E4D7C8CB8F"]
+			description: [
+				"&b干渴&r是一项需要偶尔打理的需求，它的消耗略快于饥饿。 "
+				""
+				"手持水壶对着任意水源右键，即可随时把水壶装满。 "
+				""
+				"有些水源可能是&3脏水&r。饮用&3脏水&r回复的干渴更少，甚至可能让你&2生病&r。 "
+				""
+				"要&b净化&r水，你可以把水壶放进熔炉里&c加热&r。"
+				""
+				"此外还有多种天然的纯净水源，比如水果、水生植物和各种果汁。"
+			]
+			hide_until_deps_complete: true
+			icon: "legendarysurvivaloverhaul:canteen"
+			id: "36AD0537D6387B9E"
+			rewards: [{
+				id: "0399F8D6163E2621"
+				item: "farmersdelight:melon_juice"
+				type: "item"
+			}]
+			tasks: [{
+				id: "63A1C67B23CD7531"
+				item: "legendarysurvivaloverhaul:canteen"
+				title: "合成一个&9水壶&r"
+				type: "item"
+			}]
+			title: "&b干渴&r"
+			x: 10.51d
+			y: 4.52d
+		}
+		{
+			dependencies: ["5717B7A12AE12ABD"]
+			description: [
+				"可以把升级装入背包，提供独特而实用的工具！ "
+				""
+				"&a拾取升级&r会自动把你拾取的物品移入背包。"
+				""
+				"要查看所有可用升级，请在 &lJEI&r 中搜索“&b背包升级&r”（即物品栏右侧的物品搜索栏）"
+			]
+			id: "150FFB64FD9603BB"
+			subtitle: "携带更方便！"
+			tasks: [{
+				id: "2115BECD4AF1CDD5"
+				item: "sophisticatedbackpacks:pickup_upgrade"
+				title: "合成&5拾取升级&r"
+				type: "item"
+			}]
+			title: "可选：&a背包升级&r"
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69D50E802B187571"]
+			description: [
+				"使用&6锻造台&r，可以把&d宝石&r镶嵌进任何带有&7镶孔&r的装备中"
+				""
+				"&7镶孔&r必定出现在&5史诗&r或更好的装备上，不过偶尔也会出现在&9珍贵&r乃至&2罕见&r装备上。"
+			]
+			hide_until_deps_complete: true
+			id: "643CDE5D0AA55C2A"
+			rewards: [{
+				id: "5ADB4DF38CFC090C"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "强大的晶体！"
+			tasks: [
+				{
+					id: "4A8808BB3558AD36"
+					item: {
+						Count: 1
+						id: "apotheosis:gem"
+						tag: { }
+					}
+					match_nbt: false
+					title: "获得任意一颗&d宝石&r"
+					type: "item"
+				}
+				{
+					id: "3EC12403137EEDEE"
+					item: "minecraft:smithing_table"
+					title: "合成一个&6锻造台&r"
+					type: "item"
+				}
+			]
+			title: "可选：&d宝石&r"
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4BFBBE1C7A6950A6"]
+			description: [
+				"背包可以升级，以获得更多物品栏槽位！"
+				""
+				"除了更多物品栏槽位，某些升级还会额外提供&a升级槽位&r。"
+			]
+			hide_until_deps_complete: true
+			id: "5717B7A12AE12ABD"
+			rewards: [{
+				id: "6323824224245F2E"
+				item: "sophisticatedbackpacks:upgrade_base"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "装下更多！"
+			tasks: [{
+				id: "42A451FA58ECE348"
+				item: "sophisticatedbackpacks:copper_backpack"
+				title: "将背包升级至 &6铜&r 阶"
+				type: "item"
+			}]
+			title: "可选：&6更大的背包&r"
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4D3490E4D7C8CB8F"]
+			description: [
+				"影响体温的环境因素："
+				"- &7天气&r"
+				"- &b海拔&r"
+				"- &9潮湿&r"
+				"- &e日照&r与 &8荫蔽&r"
+				"- &2生物群系&r"
+				"- &d季节&r"
+				""
+				"你可以用装备抵消这些温度影响："
+				"&c+x 温度&r可以抵御寒冷。"
+				"&b-x 温度&r可以抵御炎热。"
+				""
+				"部分 &2食物&r也会 &c升高&r或 &b降低&r你的体温。"
+				""
+				"制作 &b冰桶&r或 &c加热炉&r来调节一片区域的温度。它们在 &6室内&r效果好得多。"
+				""
+				"__________________________"
+				""
+				"你还能在世界各处找到 &c灸炎蕨&r与 &b寒冰蕨&r。"
+				""
+				"长成之后即可采收，掉落带有特殊效果的 &2叶片&r。 "
+				""
+				"&2蕨叶&r可与 &7线&r混合，再在 &6缝纫机&r上织成护甲。"
+				""
+				"它们也能酿成 &d耐温药水&r。"
+				""
+				"可用来酿造 &d完全免疫温度的药水&r。 "
+			]
+			hide_until_deps_complete: true
+			icon: "minecraft:campfire"
+			id: "79EA78D15B5DFDC0"
+			rewards: [
+				{
+					id: "2CA08FFA6CF6CBAF"
+					item: "minecraft:soul_torch"
+					type: "item"
+				}
+				{
+					id: "69BEA26C29E4080A"
+					item: "legendarysurvivaloverhaul:sewing_table"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "370BC92ECBAB0EAA"
+				item: "minecraft:torch"
+				title: "制作一支 &c火把&r"
+				type: "item"
+			}]
+			title: "&c炎热&r与 &b寒冷&r"
+			x: 13.525d
+			y: 4.52d
+		}
+	]
+	title: " &a引言"
+}

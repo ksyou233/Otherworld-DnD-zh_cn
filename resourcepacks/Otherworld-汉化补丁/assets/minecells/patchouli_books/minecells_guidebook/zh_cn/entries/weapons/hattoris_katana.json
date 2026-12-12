@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_20_grenadiers",
+  "name": "服部的武士刀",
+  "category": "minecells:weapons",
+  "icon": "minecells:hattoris_katana",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:hattoris_katana"
+      },
+      "text": "服部的武士刀可以蓄力，发动一次瞬间突进斩击，对沿途所有敌人造成伤害，并将你向前传送。"
+    }
+  ]
+}

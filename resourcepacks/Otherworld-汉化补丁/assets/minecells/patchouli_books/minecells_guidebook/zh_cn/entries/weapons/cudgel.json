@@ -1,0 +1,14 @@
+{
+  "name": "击晕盾",
+  "category": "minecells:weapons",
+  "icon": "minecells:cudgel",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:cudgel"
+      },
+      "text": "格挡敌人的攻击时，击晕盾会施加短暂的眩晕效果。<br><br>如果改为成功招架，眩晕时间会更长。"
+    }
+  ]
+}

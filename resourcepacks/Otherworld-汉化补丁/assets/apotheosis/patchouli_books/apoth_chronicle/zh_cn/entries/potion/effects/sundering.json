@@ -1,0 +1,17 @@
+{
+  "name": "破甲",
+  "icon": "attributeslib:textures/mob_effect/sundering.png",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)破甲$()药水是一种负面效果。$(p)受其影响时，受到的所有伤害每级提高 20%。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "它是对抗抗性的直接手段，并与抗性相加计算。$(p)如果你同时拥有破甲 II 和抗性 II，你受到的伤害就会恢复正常。"
+    }
+  ]
+}

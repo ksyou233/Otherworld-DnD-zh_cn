@@ -1,0 +1,13 @@
+{
+  "name": "当前生命值伤害",
+  "icon": "minecraft:dragon_head",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)当前生命值伤害$()是一种命中时伤害。每次命中，你都会造成目标当前生命值一定比例的额外物理伤害。$(p)该属性只出现在重型武器上。"
+    }
+  ]
+}

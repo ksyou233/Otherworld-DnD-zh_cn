@@ -1,0 +1,22 @@
+{
+  "name": "持盾者",
+  "category": "minecells:mobs",
+  "icon": "minecells:shieldbearer_spawn_egg",
+  "advancement": "minecells:book/mobs/shieldbearer",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:shieldbearer{HandItems: [{id: \"minecraft:shield\", tag: {Damage: 0}, Count: 1b}, {}]}",
+      "title": "持盾者",
+      "text": "无法从正面攻击它。它会不时举盾向你冲锋。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/prison",
+        "minecells:dimensions/ramparts"
+      ]
+    }
+  ]
+}

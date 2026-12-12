@@ -1,0 +1,14 @@
+{
+  "name": "多头弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:multiple_nocks_bow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:multiple_nocks_bow"
+      },
+      "text": "多头弓会消耗最多 3 支箭（不足则按现有数量），在你前方同一水平面上射出。"
+    }
+  ]
+}

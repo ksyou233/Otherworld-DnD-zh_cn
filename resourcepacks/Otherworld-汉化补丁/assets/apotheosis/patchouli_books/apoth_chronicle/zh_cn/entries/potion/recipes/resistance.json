@@ -1,0 +1,19 @@
+{
+  "name": "抗性",
+  "icon": "minecraft:textures/mob_effect/resistance.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)抗性$()是一种相当实用的效果，在原版中没有配方。$(p)每级对来自所有来源的伤害提供 +20% 减免。$(p)你还需要它来酿制$(l:apotheosis:potion/effects/sundering)破甲$()药水。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "酿造配方",
+      "item": "minecraft:shulker_shell",
+      "text": "该药水可以用粗制的药水和潜影壳酿制。$(p)它可以通过常规材料延长时效、强化等级，或制成喷溅型药水。"
+    }
+  ]
+}

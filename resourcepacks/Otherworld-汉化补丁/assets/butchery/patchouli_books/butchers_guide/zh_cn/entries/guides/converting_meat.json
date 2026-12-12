@@ -1,0 +1,25 @@
+{
+  "name": "肉类转换",
+  "icon": "minecraft:beef",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:beef",
+      "link_recipe": true,
+      "title": "肉类转换",
+      "text": "不想用屠宰模组的肉？没问题！屠宰模组的肉可以转换成原版肉类，只要把它放进工作台即可，前提是存在对应的原版肉类。也可以用农夫乐事的砧板来完成！"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:beefconversion",
+      "recipe2": "butchery:porkconversion"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:muttonconversion"
+    }
+  ]
+}

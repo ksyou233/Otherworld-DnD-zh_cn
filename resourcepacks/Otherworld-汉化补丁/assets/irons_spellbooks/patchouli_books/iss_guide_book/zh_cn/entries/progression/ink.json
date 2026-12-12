@@ -1,0 +1,38 @@
+{
+  "name": "墨水",
+  "icon": "irons_spellbooks:epic_ink",
+  "category": "irons_spellbooks:root",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:common_ink",
+      "text": "普通墨水是最常见的墨水（名字便由此而来），可用于撰写最低等级的法术卷轴。如果某个法术的最低等级高于普通，就无法用普通墨水撰写。其他所有墨水也是同样的道理。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:uncommon_ink",
+      "text": "比普通墨水少见一些，可撰写略强一些的法术卷轴。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:rare_ink",
+      "text": "稀有墨水通常能在魔法宝箱中找到，也可以通过击杀会施法的生物获得。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:epic_ink",
+      "text": "史诗墨水以及其他所有高稀有度墨水的最佳来源是魔法宝物，或是击杀会施法的生物。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:legendary_ink",
+      "text": "最稀有的墨水，可撰写最强大的法术卷轴。请记住，有些法术拥有多个传说等级，需要借助奥术铁砧才能获得。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

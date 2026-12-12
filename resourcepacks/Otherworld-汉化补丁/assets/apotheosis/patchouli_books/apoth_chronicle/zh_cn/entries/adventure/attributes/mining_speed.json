@@ -1,0 +1,13 @@
+{
+  "name": "挖掘速度",
+  "icon": "minecraft:netherite_pickaxe",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "提高你的$(9)挖掘速度$()会加快你破坏方块的速度。在 1.0 的基础值下，你像平常一样破坏方块。$(p)出现在镐和锹上。"
+    }
+  ]
+}

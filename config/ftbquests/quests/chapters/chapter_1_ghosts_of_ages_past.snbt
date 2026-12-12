@@ -1,0 +1,565 @@
+{
+	autofocus_id: "25C4269D9783091B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1_ghosts_of_ages_past"
+	group: "47B0A784051454EE"
+	hide_quest_until_deps_complete: true
+	icon: "otherworld:death_stone"
+	id: "177821E51638C827"
+	images: [
+		{
+			height: 10.0d
+			image: "realmrpg_quests:textures/screens/quest_book_bg.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.52112676056338d
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			height: 13.0d
+			image: "otherworld:textures/chapter_one.png"
+			rotation: 0.0d
+			width: 18.0d
+			x: -5.0d
+			y: 1.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["53FD6D212F70D484"]
+			description: [
+				"{image:otherworld:textures/posessed_paladin.png width:120 height:180 align:center}"
+				""
+				""
+				""
+				"低语赐予力量。"
+				""
+			]
+			id: "0F5B65A4DC665C6C"
+			rewards: [{
+				id: "67C79BBDB3A2A505"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "他位于一座废弃墓穴中。"
+			tasks: [{
+				entity: "legendary_monsters:posessed_paladin"
+				icon: "legendary_monsters:eye_of_ghost"
+				id: "03F7C9DA5B9B2488"
+				title: "[等级 4] 魄攫圣骑"
+				type: "kill"
+				value: 1L
+			}]
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C64330FB307C23C"]
+			description: ["{image:otherworld:textures/captain_cornelia.png width:120 height:100 align:center}"]
+			id: "1AD7DB0F192E3A55"
+			rewards: [{
+				id: "16992260FCA81E31"
+				type: "xp"
+				xp: 350
+			}]
+			subtitle: "在&3寒冰迷宫&r里，于她那艘废弃的船旁吹响贝壳号角，将她唤出。\\n\\n要破开她的防御，对她施加&8虚弱&r。"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: "aquamirae:rune_of_the_storm"
+				id: "572B311673B0B1BB"
+				title: "[等级 5] 科妮莉亚船长的鬼魂"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["04343D2A9C34BC47"]
+			description: ["{image:otherworld:textures/draugr_boss.png width:130 height:150 align:center}"]
+			id: "2F6F8CA5321EBECA"
+			subtitle: "一位为一句从未应验的预言苦练一生的战士。\\n\\n他长眠于上古勇士之墓——用&b月石罗盘&r找到它。"
+			tasks: [{
+				entity: "soulsweapons:draugr_boss"
+				icon: {
+					Count: 1
+					id: "soulsweapons:draugr"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4258F7B1AF3CBD56"
+				title: "[等级 6] 古英雄的遗骸"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6A1272499C491048"]
+			description: [
+				"{image:otherworld:textures/lich.png width:150 height:150 align:center}"
+				""
+				"“心灵的本质难以参透。愚人以为它必须以生命的延续为前提。故事远不止于此。”"
+				"&7——巫妖的日志&r"
+			]
+			id: "4D302ED193B29EA1"
+			rewards: [{
+				id: "6BF65A76AFC396E8"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "pentagon"
+			size: 1.25d
+			subtitle: "一位痴迷于生死奥秘的强大法师。\\n\\n在四座錾制石祭坛中各放入一颗&b灵魂之星&r，便可将他召出。"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				icon: "bosses_of_mass_destruction:soul_star"
+				id: "0B62EDD4F4F4204F"
+				title: "[等级 7] 暗夜巫妖"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.75d
+			y: 10.0d
+		}
+		{
+			dependencies: ["583549022CAC7998"]
+			description: [
+				"{image:otherworld:textures/dead_king.png width:100 height:200 align:center}"
+				""
+				"但这里有什么呢，乌尔弗里克？还剩下什么？"
+			]
+			id: "5F2041DE2169DEF8"
+			rewards: [{
+				id: "7438CA4BBAC5317E"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "暗夜巫妖最成功的实验体——也是最悲惨的一个。\\n\\n他妄想让自己的王国永世长存，最终却只能永远守着一座空寂的王座。"
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				icon: "irons_spellbooks:blood_staff"
+				id: "3AC9070CD04E1CD3"
+				title: "[等级 8] &4死者之王&r"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5F2041DE2169DEF8"]
+			description: [
+				"巫妖的著述里提到，他塔下&b圣所&r中的一座&2祭坛&r会对&o“纯粹的绝望所凝炼的精华”&r起反应。 "
+				""
+				"&4死者之王&r掉落的&8项链&r，必定正是为此而备。 "
+			]
+			icon: "otherworld:death_stone"
+			id: "55745170634264F2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6497B8B08658EE25"
+					table_id: 402326275143769200L
+					type: "choice"
+				}
+				{
+					auto: "invisible"
+					command: "/gamestage add @s chapter_1 true"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:soul_speed"
+								lvl: 7s
+							}]
+						}
+					}
+					id: "7A67F9F0EDB91EDD"
+					silent: true
+					title: "解锁角色等级 6+"
+					type: "command"
+				}
+				{
+					id: "7940D3AD6D184E4D"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					id: "0C7BF40FF41147FC"
+					item: "legendarysurvivaloverhaul:heart_container"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "在巫妖塔下的&b圣所&r中，为&8哀恸项链&r注入力量。 "
+			tasks: [{
+				id: "26D0406B1B0B2B20"
+				item: "otherworld:death_stone"
+				title: "获得&4死亡之石&r"
+				type: "item"
+			}]
+			title: "绝望精华"
+			x: -10.625d
+			y: 9.375d
+		}
+		{
+			dependencies: ["2F6F8CA5321EBECA"]
+			description: ["{image:otherworld:textures/night_shade.png width:130 height:150 align:center}"]
+			id: "0EF7950125EE70A4"
+			rewards: [{
+				id: "67ADF82C74B36E2C"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "pentagon"
+			size: 1.25d
+			subtitle: "上古勇士的阴影，被失落潜能的悲恸与不甘扭曲。它会附身附近的玩家。\\n\\n由被击败的上古勇士生成。"
+			tasks: [{
+				entity: "soulsweapons:night_shade"
+				icon: {
+					Count: 1
+					id: "soulsweapons:forlorn_scythe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "7D4163271D25F874"
+				title: "[等级 6] 狂乱之影"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.125d
+			y: 11.25d
+		}
+		{
+			dependencies: ["04343D2A9C34BC47"]
+			id: "6A1272499C491048"
+			subtitle: "&b暗夜巫妖&r力量的一块碎片，仍与源头相连——掷出一枚，跟随它即可找到&b巫妖之塔&r。\\n\\n&2亡灵&r会掉落&b灵魂之星&r"
+			tasks: [{
+				id: "650F24199C5F826D"
+				item: "bosses_of_mass_destruction:soul_star"
+				title: "获得一颗&b灵魂之星"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["28F686844D6920F8"]
+			id: "589B6BE23946BA47"
+			rewards: [{
+				id: "108CFF839BEC9C41"
+				type: "xp"
+				xp: 1000
+			}]
+			subtitle: "巫妖派出的恐怖幻影，专为汲取干涉者的生命之力。它的出现，标志着死灵腐化正在加深。\\n\\n在第 10 夜之后出现，猎杀所有干涉者。"
+			tasks: [{
+				entity: "born_in_chaos_v1:lifestealer_true_form"
+				icon: "born_in_chaos_v1:lifestealer_skull"
+				id: "01F2DC61E8331E4A"
+				title: "(可选) 击败&4窃命者"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["215B11F593D82984"]
+			icon: "born_in_chaos_v1:nightmare_stalker_skull"
+			id: "25C4269D9783091B"
+			rewards: [{
+				id: "30A95544CEAA7894"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "巫妖派出的阴影猎手，专门清除威胁。它那令人脊背发寒的低语，回响着巫妖权势扩张时与日俱增的恐惧。\\n\\n从第三夜起出现，铲除一切阻碍其主计划的障碍。"
+			tasks: [{
+				entity: "born_in_chaos_v1:nightmare_stalker"
+				id: "23EE8D75805C9FFD"
+				title: "(可选) 击杀一只&1梦魇循踪兽&r"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["589B6BE23946BA47"]
+			id: "63216906038EA251"
+			rewards: [
+				{
+					id: "63923D0F58E8BE2D"
+					item: {
+						Count: 1
+						id: "valoria:ethereal_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "376C8FF9A57EA398"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			subtitle: "身披破烂长袍，这名亡灵传教士散播巫妖的影响，猎杀那些抗拒“不死恩赐”的人。\n\n从第 10 夜起出现，执行巫妖的意志。"
+			tasks: [{
+				entity: "born_in_chaos_v1:missioner"
+				icon: {
+					Count: 1
+					id: "born_in_chaos_v1:missionary_hat_helmet"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "3E07E8FF7725C6B3"
+				title: "(可选) 击败&d传教士&r"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["25C4269D9783091B"]
+			id: "28F686844D6920F8"
+			rewards: [{
+				id: "39EF198784314AD7"
+				type: "xp"
+				xp: 500
+			}]
+			subtitle: "他曾是英勇的战士，如今被扭曲为巫妖的走卒。这位堕落的骑士，正是所有抗拒不死狂潮者的下场写照。\\n\\n一名被腐化的勇士，被派来碾碎一切反抗。"
+			tasks: [{
+				entity: "born_in_chaos_v1:fallen_chaos_knight"
+				icon: "born_in_chaos_v1:death_totem"
+				id: "0D229521F0963898"
+				title: "(可选) 击败&3堕落混沌骑士&r"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			description: ["“亡灵不再只是蹒跚挪步了。我见过它们列队、谋划，用我听不懂的语言彼此低语……”"]
+			id: "5C297931430CAF19"
+			subtitle: "异界之下，古老的轰鸣日益深沉。亡者开始起身，带着一种令人恐惧的明确目的。\\n\\n究竟是什么力量，在推动它们的复苏？ "
+			tasks: [{
+				icon: "scholar:black_writable_book"
+				id: "5E559F7B7E96E50F"
+				observe_type: 5
+				timer: 0L
+				title: "找到一只&2僵尸"
+				to_observe: "minecraft:zombie"
+				type: "observation"
+			}]
+			title: "&4第一章&r&0| &f往昔岁月的幽魂"
+			x: -10.5d
+			y: 7.0d
+		}
+		{
+			id: "3E23E47D7B1AE506"
+			invisible: true
+			rewards: [{
+				id: "6431BC05418CF2DD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "一具寻常的尸骸，正开始腐烂，渐渐化作白骨。 \n\n复活死者中最基础、却也危险的一员。"
+			tasks: [{
+				entity: "born_in_chaos_v1:decaying_zombie"
+				icon: "minecraft:zombie_head"
+				id: "6E22B6200AC53647"
+				title: "(可选) 击杀一只&2腐烂僵尸&r"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3E23E47D7B1AE506"]
+			icon: "born_in_chaos_v1:shattered_skull"
+			id: "215B11F593D82984"
+			rewards: [{
+				id: "5ED903959C41A804"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "更强壮、更凶残，而且出奇地狡猾。这具亡灵怪物似乎还残留着一缕生前的战斗本领。\n\n蹒跚死尸中更强悍的变种。"
+			tasks: [{
+				entity: "born_in_chaos_v1:zombie_bruiser"
+				id: "39D44629D9EB1222"
+				title: "(可选) 击杀一只&2健壮僵尸&r"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"4D302ED193B29EA1"
+				"0EF7950125EE70A4"
+			]
+			description: ["{image:otherworld:textures/wayward_compass.png width:150 height:75 align:center}"]
+			hide_until_deps_visible: false
+			id: "1BBA56556DCE70EE"
+			invisible_until_tasks: 1
+			min_required_dependencies: 1
+			rewards: [{
+				count: 4
+				id: "0B5AE9B63D7D96FB"
+				item: "irons_spellbooks:arcane_essence"
+				type: "item"
+			}]
+			subtitle: "还提到要使用“&3归途指南针&r”。"
+			tasks: [{
+				id: "245A3B404CDFD906"
+				item: "otherworld:lich_journal"
+				match_nbt: false
+				title: "获得&b巫妖的日志&r"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5C297931430CAF19"]
+			description: ["{image:otherworld:textures/eye_of_ghost.png width:150 height:75 align:center}"]
+			icon: {
+				Count: 1
+				id: "minecraft:written_book"
+				tag: {
+					author: "???"
+					"otherworld:is_quest_item": 1b
+					pages: [
+						"{\"text\":\"Greetings my child; \n\nI hope you're enjoying your new capabilities. \n\nContinue to sow chaos however you can. Fear is growing, suffering abounds - All according to plan.\"}"
+						"{\"text\":\"The Paladin Kaelen is a threat to our cause.\n\nThe longer he lives, espousing his virtuous nonsense, the bolder the populace becomes.\n\nHe must be dealt with. The &3Eye of the Ghosts&r is now linked to him - use it to track him down.\"}"
+					]
+					resolved: 1b
+					title: "残破信函"
+				}
+			}
+			id: "53FD6D212F70D484"
+			rewards: [{
+				count: 4
+				id: "4AC9E88EDDA2A85D"
+				item: "minecraft:soul_sand"
+				type: "item"
+			}]
+			subtitle: "看来亡灵有了某种新的主人。\\n\\n僵尸掉落的便笺提到了一位圣武士，还提到要用&3鬼魂之眼&r找到他"
+			tasks: [{
+				id: "5A963A1DDF4375F2"
+				item: "otherworld:lich_missive"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "找到并阅读僵尸身上的&2信函&r。"
+			x: -9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["42B1BFC324919137"]
+			id: "3C64330FB307C23C"
+			subtitle: "&6船长&r已不见踪影，但船上的航海记录提到她曾&3潜入水下&r。\\n\\n用&2贝壳号角&r应该能把她唤上来。"
+			tasks: [{
+				id: "2A5AAF9ACD81BDE1"
+				item: "aquamirae:shell_horn"
+				title: "获得一只&2贝壳号角&r"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0F5B65A4DC665C6C"]
+			id: "784706A77F7FC7E3"
+			rewards: [{
+				id: "24F1FBD3773006C7"
+				item: {
+					Count: 1
+					id: "naturescompass:naturescompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "圣武士认为&6海盗&r或许掌握着关于亡灵威胁日益壮大的内幕，并打算审讯一位&6海盗船长&r。\\n\\n他临终前要去的最后一站，正是寻找&b冰封水域中的沉船&r。"
+			tasks: [{
+				id: "0B6AB170C940492E"
+				item: "otherworld:kaelen_journal"
+				match_nbt: false
+				title: "阅读圣武士的&2日志&r"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["784706A77F7FC7E3"]
+			description: [
+				"&4海盗之眼&r或许有助于定位他们。"
+				"{image:otherworld:textures/eye_of_pirates.png width:200 height:100 align:center}"
+			]
+			id: "42B1BFC324919137"
+			subtitle: "最可能是在&b冰冻深海&r。"
+			tasks: [{
+				icon: "aquamirae:pirate_pouch"
+				id: "0F309A7476CB4E02"
+				structure: "aquamirae:ship"
+				title: "找到&6搁浅的海盗船&r"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1AD7DB0F192E3A55"]
+			id: "04343D2A9C34BC47"
+			subtitle: "科妮莉亚怀疑她的委托人——一位&b巫妖&r——藏起了什么贵重之物。\\n\\n她提到两条路：或去寻找巫妖常去拜访的&8上古勇士&r，或直接在他塔中直面&b巫妖&r本人。\\n\\n&o玩法提示：&b巫妖&r&o是空战，只推荐远程或法系角色。 \\n上古勇士与狂乱之影更难对付，但近战角色也能与之一战。"
+			tasks: [{
+				id: "7B54423D988999B3"
+				item: "otherworld:cornelia_log"
+				match_nbt: false
+				title: "阅读&6科妮莉亚的航海日志"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1BBA56556DCE70EE"]
+			id: "583549022CAC7998"
+			subtitle: "&3归途指南针&r指向这处地下安息之所，&4死者之王&r便长眠于此。"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "irons_spellbooks:wayward_compass"
+					tag: { }
+				}
+				id: "4065D07AEA28788D"
+				structure: "irons_spellbooks:catacombs"
+				title: "找到&2地下墓穴&r。"
+				type: "structure"
+			}]
+			x: -7.0d
+			y: 10.0d
+		}
+	]
+	title: " &3往昔岁月的幽魂&r &f|&r &7(等级 2+)&r"
+}

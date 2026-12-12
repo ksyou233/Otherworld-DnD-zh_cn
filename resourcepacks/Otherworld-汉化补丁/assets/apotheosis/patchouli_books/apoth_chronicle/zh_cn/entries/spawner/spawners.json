@@ -1,0 +1,17 @@
+{
+  "name": "刷怪笼",
+  "icon": "minecraft:spawner",
+  "category": "apotheosis:spawner/spawner",
+  "flag": "apotheosis:spawner",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)刷怪笼$()是一种能从虚空中引导实体的魔法方块。$(p)不过你早就知道了，那就说说新东西吧。$(p)在神化中，可以用$(9)精准采集$()取下刷怪笼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "以此方式采集刷怪笼会额外消耗耐久。$(p)刷怪笼拥有一系列控制其运作的$(l:apotheosis:spawner/stats)刷怪笼属性$()。$(p)这些属性可以通过$(l:apotheosis:spawner/modifiers)刷怪笼调节器$()来改变。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "附魔过滤",
+  "icon": "apotheosis:filtering_shelf",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "有时，在附魔过程中完全避开某些附魔是很有必要的。$(p)$(9)水之过滤海洋书架$()就能做到这一点。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:filtering_shelf",
+      "title": "水生过滤",
+      "text": "该书架最多可放入六本只带单一附魔的附魔书，使这些附魔不再出现。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使用方法很简单：放入一本只带单一附魔的附魔书，其上的附魔就是你想屏蔽的附魔。$(p)之后该附魔就不会再出现在附魔台中。$(p)书架还会根据放入的附魔书数量获得$(eterna)和$(arcana)。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "注意：放入书籍的方式与使用雕纹书架相同，且书架必须放在有效的书架槽位才能运作。$(p)被屏蔽的附魔会反映在$(l:apotheosis:enchanting/table/info)附魔信息界面$()中。"
+    }
+  ]
+}

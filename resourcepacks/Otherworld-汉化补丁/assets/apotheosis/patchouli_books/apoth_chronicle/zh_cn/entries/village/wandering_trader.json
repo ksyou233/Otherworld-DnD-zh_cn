@@ -1,0 +1,21 @@
+{
+  "name": "流浪商人",
+  "icon": "minecraft:emerald",
+  "category": "apotheosis:village/village",
+  "flag": "apotheosis:village",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你有没有遇见过那种突然出现在你家草坪上的可疑商人？$(p)他们被称为$(9)流浪商人$()。$(p)通常他们只卖些没用的破烂。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不过，神化为他们的交易表添加了大量新交易，让他们真正值得与之打交道。$(p)这些交易包括$(9)信标$()、$(9)不死图腾$()，以及附有大量附魔的钻石装备。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "神化还提高了流浪商人的生成概率，并允许他们生成在地下，而不只限于地表。"
+    }
+  ]
+}

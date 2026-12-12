@@ -1,0 +1,16 @@
+{
+  "name": "冰霜骨",
+  "icon": "butchery:icey_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:icey_bone",
+      "link_recipe": true,
+      "title": "冰霜骨",
+      "text": "冰霜骨通过屠宰流浪者尸体获得。用$(l:butchery:blocks/pestle_and_mortar)研钵与研杵$()可将骨头磨成冰霜骨粉，再用骨粉把普通水源方块转化成冰块。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:promenade",
+  "name": "刺客匕首",
+  "category": "minecells:weapons",
+  "icon": "minecells:assassins_dagger",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:assassins_dagger"
+      },
+      "text": "刺客匕首是一把轻快的小武器。背刺敌人（即攻击没有面向你的敌人）时，它会造成暴击伤害。"
+    }
+  ]
+}

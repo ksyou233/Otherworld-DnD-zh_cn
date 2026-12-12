@@ -1,0 +1,38 @@
+{
+  "name": "词缀",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(6)词缀$()是词缀物品的核心驱动力。每个词缀都与附魔非常相似，为它所依附的物品提供特定的加成。$(p)本书不会列出所有词缀，那需要你自己去探索，但会帮助你理解它们。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "词缀类型",
+      "text": "词缀有几种不同的类型，每种类型都能提供一组特定的功能。$(p)物品上会施加哪些类型的词缀，取决于该物品的$(l:apotheosis:adventure/affix_loot/rarities)稀有度$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "属性词缀",
+      "text": "最常见的词缀类型是属性词缀。这类词缀为特定属性提供简单加成，在所有稀有度中都可出现。稀有度越高，获得的属性词缀越多。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "效果词缀",
+      "text": "效果词缀是最有意思的一类词缀。它们可以自由地为你的物品添加各种额外功能，从简单的实用加成到强大的战斗效果。$(p)它们只会出现在珍贵及以上的物品上。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "镶孔",
+      "text": "镶孔是一种特殊的词缀，它只是一个用于容纳$(l:apotheosis:adventure/affix_loot/gems)宝石$()的容器。$(p)宝石能带来强大的加成，但很难找到。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "耐久词缀",
+      "text": "耐久词缀使物品更能抵抗损伤，所有珍贵及以上的物品都拥有它。$(p)它在所有其他伤害抗性之后生效，因此与耐久附魔是相乘关系。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "拆解宝典",
+  "icon": "apotheosis:scrap_tome",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "拆解宝典是一种从物品中取回附魔的方式。$(p)在铁砧中将它与另一件物品结合，会销毁该物品，并随机生成一本带有部分附魔的书。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:scrap_tome",
+      "text": "你总是会获得一半的附魔（向上取整）。$(p)所选中的附魔取决于你的$(l:apotheosis:enchanting/table/seed)附魔种子$()。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "高级拆解",
+      "item": "apotheosis:improved_scrap_tome",
+      "text": "$(9)高级拆解宝典$()是拆解宝典的升级版。$(p)它会提取物品上的全部附魔，而不是一半。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:extraction_tome",
+      "text": "$(9)提取宝典$()是拆解宝典的完美版本。$(p)它会提取物品上的全部附魔，且过程中不会销毁物品。"
+    }
+  ]
+}

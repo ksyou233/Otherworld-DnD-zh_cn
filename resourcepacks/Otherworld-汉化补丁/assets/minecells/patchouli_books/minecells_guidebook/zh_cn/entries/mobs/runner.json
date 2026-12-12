@@ -1,0 +1,21 @@
+{
+  "name": "速魔",
+  "category": "minecells:mobs",
+  "icon": "minecells:runner_spawn_egg",
+  "advancement": "minecells:book/mobs/runner",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:runner",
+      "title": "速魔",
+      "text": "用臂刃打出沉重的一击。如果你试图逃跑，它会传送到你身边。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/promenade"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "均衡之刃",
+  "category": "minecells:weapons",
+  "icon": "minecells:balanced_blade",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:balanced_blade"
+      },
+      "text": "每次攻击时，均衡之刃造成的伤害都会略微提高。连续攻击 10 次后达到最大伤害，超过基础伤害的两倍。<br><br>如果你被击中，或两次攻击间隔太久，伤害的“叠加”就会重置。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "经验消耗",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在原版中，消耗等级的东西（附魔台和铁砧）会从你身上直接扣除固定数量的等级，无论你当前有多少等级。$(p)神化将这两者改为消耗“最合适”的经验量。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "对于附魔台，系统扣除的经验量，等同于你始终恰好拥有该次附魔所需等级时的经验量。$(p)铁砧也类似，只是从零级开始计算消耗（而非只计算最上面的 N 级）。"
+    }
+  ]
+}

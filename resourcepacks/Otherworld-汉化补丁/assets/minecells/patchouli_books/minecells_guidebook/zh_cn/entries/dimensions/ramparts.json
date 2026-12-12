@@ -1,0 +1,34 @@
+{
+  "name": "壁垒",
+  "category": "minecells:dimensions",
+  "icon": "minecells:prison_bricks",
+  "sortnum": 3,
+  "advancement": "minecells:promenade",
+  "pages": [
+    {
+      "type": "minecells:dimension_image",
+      "title0": "book.minecells.entries.dimensions.ramparts.title0",
+      "title1": "book.minecells.entries.dimensions.ramparts.title1",
+      "image": "minecells:textures/gui/guidebook/images/ramparts.png"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这一道道城墙与塔楼，曾是狱卒们在牢房人满为患、无力应付时的歇脚处。只是如今，这里的气氛已与美丽的日落格格不入。<br><br>壁垒中满是危险的怪物。就算你设法走到尽头，也别以为这里的战斗就此结束。还有一名前狱卒在等着你……"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.accessible_from",
+        "minecells:dimensions/promenade",
+        "# book.minecells.common.leads_to",
+        "minecells:dimensions/black_bridge",
+        "# book.minecells.categories.mobs",
+        "minecells:mobs/undead_archer",
+        "minecells:mobs/shieldbearer",
+        "minecells:mobs/buzzcutter",
+        "minecells:mobs/inquisitor",
+        "minecells:mobs/sweeper"
+      ]
+    }
+  ]
+}

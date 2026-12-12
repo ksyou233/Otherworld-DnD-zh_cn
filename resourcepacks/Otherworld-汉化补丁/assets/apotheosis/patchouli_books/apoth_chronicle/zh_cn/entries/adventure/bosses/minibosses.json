@@ -1,0 +1,17 @@
+{
+  "name": "小首领",
+  "icon": "minecraft:skeleton_skull",
+  "category": "apotheosis:adventure/bosses",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你偶尔会在世界中看到被命名或被强化的生物。$(p)它们很可能是$(9)神化小首领$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这些生物会随机取代其正常同类出现。$(p)保持警惕。"
+    }
+  ]
+}

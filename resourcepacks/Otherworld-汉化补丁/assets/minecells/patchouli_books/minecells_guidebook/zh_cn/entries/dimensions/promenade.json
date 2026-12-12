@@ -1,0 +1,36 @@
+{
+  "name": "有罪者的大道",
+  "category": "minecells:dimensions",
+  "icon": "minecells:red_putrid_sapling",
+  "sortnum": 2,
+  "advancement": "minecells:prison",
+  "pages": [
+    {
+      "type": "minecells:dimension_image",
+      "title0": "book.minecells.entries.dimensions.promenade.title0",
+      "title1": "book.minecells.entries.dimensions.promenade.title1",
+      "image": "minecells:textures/gui/guidebook/images/promenade.png"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "森林原本迷人的乡野气息，已被一种……不太宜人的氛围取代。<br><br>有罪者的大道是一片开阔地，敌人会从四面八方朝你袭来。<br><br>这片生物群系的危险值得一闯，因为藤蔓符文就藏在这里，而前往其他区域正需要它。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.accessible_from",
+        "minecells:dimensions/prison",
+        "# book.minecells.common.leads_to",
+        "minecells:dimensions/ramparts",
+        "# book.minecells.common.important_content",
+        "minecells:items/vine_rune",
+        "# book.minecells.categories.mobs",
+        "minecells:mobs/leaping_zombie",
+        "minecells:mobs/grenadier",
+        "minecells:mobs/mutated_bat",
+        "minecells:mobs/runner",
+        "minecells:mobs/protector"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "飞咬虫",
+  "category": "minecells:mobs",
+  "icon": "minecells:buzzcutter_spawn_egg",
+  "advancement": "minecells:book/mobs/buzzcutter",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:buzzcutter",
+      "title": "飞咬虫",
+      "text": "这种奇特的鸟类生物常成群出现，四处盘旋，一旦靠近就用尖牙攻击你。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/ramparts"
+      ]
+    }
+  ]
+}

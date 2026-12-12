@@ -1,0 +1,27 @@
+{
+  "name": "肿胀眼魔",
+  "category": "minecells:bosses",
+  "icon": "minecells:conjunctivius_respawn_rune",
+  "advancement": "minecells:insufferable_crypt",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:conjunctivius{forDisplay:true}",
+      "title": "肿胀眼魔",
+      "text": "这只怪物从一堆变异的尸体中诞生，最终长成了如今的体型。人们用锁链将她锁在地窖里，希望能借此阻止她再掀祸端。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "红色射线是她即将挣脱锁链、向你冲撞的前兆。在战斗后期，她还会从眼睛中射出有毒的绿色泪水。<br><br>生命值降低到一定程度后，她会进入无敌状态，并召唤数根触手助战。击败这些触手后，她才会再次变得可以受到伤害。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/insufferable_crypt",
+        "# book.minecells.common.summons",
+        "minecells:mobs/sewers_tentacle"
+      ]
+    }
+  ]
+}

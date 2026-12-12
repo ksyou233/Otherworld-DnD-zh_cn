@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/run_in_the_promenade",
+  "name": "迅捷之弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:quick_bow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:quick_bow"
+      },
+      "text": "按住拉满迅捷之弓，即可连续不断地射出箭矢。"
+    }
+  ]
+}

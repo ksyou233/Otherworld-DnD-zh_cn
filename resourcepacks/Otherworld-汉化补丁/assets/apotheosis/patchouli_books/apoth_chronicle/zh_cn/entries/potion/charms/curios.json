@@ -1,0 +1,13 @@
+{
+  "name": "饰品",
+  "icon": "curios:textures/slot/empty_charm_slot.png",
+  "category": "apotheosis:potion/charms",
+  "flag": "&apotheosis:potion,apotheosis:curiosloaded",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "安装$(9)饰品$()模组后，你可以将药水护符装备在$(9)护符$()槽位中。$(p)它们的作用与放在物品栏中完全相同。"
+    }
+  ]
+}

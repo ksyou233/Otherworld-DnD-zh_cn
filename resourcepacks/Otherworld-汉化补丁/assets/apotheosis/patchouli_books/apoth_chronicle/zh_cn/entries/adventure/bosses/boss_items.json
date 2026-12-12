@@ -1,0 +1,17 @@
+{
+  "name": "首领物品",
+  "icon": "minecraft:ender_chest",
+  "category": "apotheosis:adventure/bosses",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "每位首领都恰好被一件词缀物品强化，此外还有其余全部附魔的装备。$(p)这件词缀物品在死亡时必定掉落，且与其他词缀战利品来源相比，它有更高的概率是更高稀有度。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这件物品本身便是你击杀首领后取得的战利品，而且它很可能物有所值。$(p)作为原主人的纪念，每件首领物品都会在名称前加上该首领的名字。"
+    }
+  ]
+}

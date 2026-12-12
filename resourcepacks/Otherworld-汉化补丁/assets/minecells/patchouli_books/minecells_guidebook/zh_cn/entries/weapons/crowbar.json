@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_30_leaping_zombies",
+  "name": "撬棍",
+  "category": "minecells:weapons",
+  "icon": "minecells:crowbar",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:crowbar"
+      },
+      "text": "撬棍可以让你瞬间破坏门。破门之后的一小段时间内，它会造成暴击伤害。"
+    }
+  ]
+}

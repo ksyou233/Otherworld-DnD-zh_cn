@@ -1,0 +1,13 @@
+{
+  "name": "自然祝福",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)自然祝福$()是一种用于锄的魔咒。$(p)它让锄可以像骨粉一样使用，但会消耗耐久度。$(p)更高的魔咒等级会降低耐久度消耗。"
+    }
+  ]
+}

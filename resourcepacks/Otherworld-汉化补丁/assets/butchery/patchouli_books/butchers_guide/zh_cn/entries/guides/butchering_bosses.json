@@ -1,0 +1,20 @@
+{
+  "name": "屠宰首领",
+  "icon": "butchery:ender_dragon_carcass",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:ender_dragon_carcass",
+      "link_recipe": true,
+      "title": "屠宰首领",
+      "text": "屠宰首领与普通生物略有不同，但大体相同。这些家伙体型巨大、分量十足，你根本抬不动，相信我……我试过。总之，用砍刀打出最后一击后（若在配置文件中开启，任何工具都行），首领的尸体就会掉到地上，如果是远古守卫者则会浮着。接下来的步骤非常简单：拿起砍刀，开剁！"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "不过要获取并屠宰首领尸体是有条件的：必须使用下界合金砍刀。"
+    }
+  ]
+}

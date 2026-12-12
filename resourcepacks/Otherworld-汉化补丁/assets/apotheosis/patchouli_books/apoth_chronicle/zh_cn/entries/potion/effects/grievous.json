@@ -1,0 +1,17 @@
+{
+  "name": "重伤",
+  "icon": "attributeslib:textures/mob_effect/grievous.png",
+  "category": "apotheosis:potion/effects",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)重伤$()药水是一种负面效果。$(p)受其影响时，受到的所有治疗都会减少。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每级降低 40% 的治疗量。$(p)达到 III 级或以上时，所有治疗效果都会被完全抵消。"
+    }
+  ]
+}

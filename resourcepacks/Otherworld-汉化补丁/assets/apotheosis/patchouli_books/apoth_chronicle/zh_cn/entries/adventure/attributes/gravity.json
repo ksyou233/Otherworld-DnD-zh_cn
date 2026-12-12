@@ -1,0 +1,13 @@
+{
+  "name": "重力",
+  "icon": "minecraft:elytra",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)重力$()是你下落的加速度，以格/平方秒为单位。$(p)它可能出现在任何东西上，也可能哪里都没有，谁知道呢。$(p)注意：重力可以为负值。在负重力下，你会向上飘浮。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "幸运",
+  "icon": "minecraft:textures/mob_effect/luck.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(6)幸运$()是一种非常奇特的效果。$(p)幸运值越高，你就能从某些来源获得更好的战利品。$(p)遗憾的是，无法得知哪些战利品来源会受到$(6)幸运$()的影响。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "酿造配方",
+      "item": "apotheosis:lucky_foot",
+      "link_recipe": true,
+      "text": "该药水可以用粗制的药水和幸运兔子脚酿制。$(p)幸运兔子脚由兔子极低概率掉落。"
+    }
+  ]
+}

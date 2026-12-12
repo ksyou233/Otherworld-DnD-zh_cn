@@ -1,0 +1,39 @@
+{
+  "name": "强化",
+  "icon": "apotheosis:augmenting_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)强化台$()是一种后期游戏制作站，用于强化物品的单个词缀。$(p)通过它，你可以升级或刷新单个词缀，而不影响其余词缀。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:augmenting_table",
+      "text": "制作强化台需要以$(9)附魔台$()为基底，让$(9)下界之星$()的能量穿过两颗$(9)神铸珍珠$()聚焦而成。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "输入槽位",
+      "text": "强化台有两个输入槽位。$(p)上方槽位放置你想要强化的物品，它必须是词缀物品。$(p)通常你只应强化至少为$(#ED7014)神话$()稀有度的物品，不过也可以考虑强化$(#BB00BB)史诗$()物品。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sigil_of_enhancement",
+      "title": "输入槽位",
+      "text": "下方槽位放置$(9)强化符石$()，这是强化所用的燃料物品。$(p)最后，你需要从下拉菜单中选择想要处理的词缀。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "升级",
+      "text": "强化台可以执行的第一项操作是升级词缀。$(p)这需要消耗两个$(9)强化符石$()，并将当前词缀的内部强度提升 25%。$(p)这能带来多大的提升因词缀而异。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "刷新",
+      "text": "强化台的第二项操作是刷新词缀。$(p)这需要消耗一个$(9)强化符石$()，并将选中的词缀替换为同类型的另一个词缀。$(p)可选的替代方案会显示在左侧。"
+    }
+  ]
+}

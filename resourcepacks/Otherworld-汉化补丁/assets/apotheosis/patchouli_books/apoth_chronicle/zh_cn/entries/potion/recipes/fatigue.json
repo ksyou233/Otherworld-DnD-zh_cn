@@ -1,0 +1,19 @@
+{
+  "name": "挖掘疲劳",
+  "icon": "minecraft:textures/mob_effect/mining_fatigue.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(c)挖掘疲劳$()是一种负面效果，通常只由守卫者施加。$(p)生效期间，你的挖掘速度每级降低 20%。$(p)它正好是$(9)急迫$()的反面。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "酿造配方",
+      "item": "minecraft:fermented_spider_eye",
+      "text": "该药水可以用$(9)急迫药水$()和发酵蛛眼酿制。$(p)它可以通过常规材料延长时效、强化等级，或制成喷溅型药水。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_50_undead_archers",
+  "name": "冰之弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:ice_bow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:ice_bow"
+      },
+      "text": "冰之弓射出的箭矢会在命中时冻结敌人。<br><br>射击需要消耗冰之箭。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_10_shieldbearers",
+  "name": "壁垒",
+  "category": "minecells:weapons",
+  "icon": "minecells:rampart",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:rampart"
+      },
+      "text": "招架攻击后，这面盾牌会使你在短时间内处于无敌状态。"
+    }
+  ]
+}

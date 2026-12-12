@@ -1,0 +1,78 @@
+{
+  "name": "后期",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "irons_spellbooks:root",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "奥术铁砧",
+      "text": "进入后期需要获得下界合金与大量基础资源，而奥术铁砧则是这一阶段的核心。$(br2)奥术铁砧是最强大的合成站，可用来提升卷轴等级、升级护甲与法术书，以及为武器注入法术。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:arcane_anvil"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "更多法术书",
+      "text": "此处展示的是最好的可合成法术书。颓残之书可在远古城市中找到。",
+      "recipe": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:dragonskin_spell_book",
+      "text": "龙鳞由末影龙掉落。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:cryomancer_helmet",
+      "recipe2": "irons_spellbooks:pyromancer_helmet",
+      "title": "学派护甲"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "例：冰霜术士护甲",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:cryomancer_boots',Count:1b},{id:'irons_spellbooks:cryomancer_leggings',Count:1b},{id:'irons_spellbooks:cryomancer_chestplate',Count:1b},{id:'irons_spellbooks:cryomancer_helmet',Count:1b}],NoBasePlate:1b}",
+      "text": "学派护甲由奥术布匹与特定的学派符文制作，配方模板如下。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:upgrade_orb",
+      "title": "升级",
+      "text": "升级是发展的最终阶段。默认情况下，所有护甲与法术书都可以升级。$(br2)特定属性的升级法球由空白升级法球与 8 个对应属性的符文合成。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:upgrade_orb",
+      "recipe2": "irons_spellbooks:fire_upgrade_orb"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "升级用合成材料",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " D S ",
+            "DA0PF"
+          ]
+        ],
+        "mapping": {
+          "D": "minecraft:deepslate",
+          "A": "irons_spellbooks:deepslate_mithril_ore",
+          "P": "irons_spellbooks:armor_pile",
+          "S": "minecraft:soul_sand",
+          "F": "minecraft:soul_fire"
+        }
+      },
+      "text": "秘银是一种稀有的主世界矿石，生成于 y = -38 以下且未暴露于空气中。需要下界合金镐才能开采。"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "irons_spellbooks:citadel_keeper",
+      "text": "灰烬源质由远古骑士掉落，它们可借由破坏下界的散落盔甲来唤醒。"
+    }
+  ]
+}

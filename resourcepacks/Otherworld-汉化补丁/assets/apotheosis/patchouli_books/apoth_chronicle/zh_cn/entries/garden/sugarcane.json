@@ -1,0 +1,16 @@
+{
+  "name": "甘蔗",
+  "icon": "minecraft:sugar_cane",
+  "category": "apotheosis:garden/garden",
+  "flag": "apotheosis:garden",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "甘蔗的最大生长高度已提高到 255。$(p)该数值可配置，因此根据整合包的不同，可能会略低。"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "minecraft:sugar_cane": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "法术卷轴",
+  "icon": "irons_spellbooks:scroll",
+  "category": "irons_spellbooks:root",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "法术卷轴",
+      "item": "irons_spellbooks:scroll",
+      "text": "法术卷轴可以在箱子中找到、从生物身上搜刮，也能合成。每个卷轴都封存着一道带有等级的法术，类似附魔书。在奥术铁砧中，将卷轴与下一等级对应稀有度的墨水结合，即可升级卷轴。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "卷轴可单独使用以施放其中的法术，从而绕开法力消耗与冷却，但卷轴会在过程中被消耗。卷轴的主要用途是抄入法术书以便反复使用，或通过炼金锅回收，转化为更有用的法术。"
+    }
+  ]
+}

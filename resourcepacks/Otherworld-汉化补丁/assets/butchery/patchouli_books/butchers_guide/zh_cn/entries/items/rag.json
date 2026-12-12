@@ -1,0 +1,21 @@
+{
+  "name": "破布",
+  "icon": "butchery:rag",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:rag",
+      "link_recipe": true,
+      "title": "破布",
+      "text": "海绵不太好获得，因此有更廉价的替代品——破布。破布的用途与海绵相同，但耐久度低得多。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:ragrecipe",
+      "text": "要打湿破布，需要手持它右键点击水源方块或装满水的炼药锅。"
+    }
+  ]
+}

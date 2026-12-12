@@ -1,0 +1,21 @@
+{
+  "name": "变异蝙蝠",
+  "category": "minecells:mobs",
+  "icon": "minecells:mutated_bat_spawn_egg",
+  "advancement": "minecells:book/mobs/mutated_bat",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:mutated_bat",
+      "title": "变异蝙蝠",
+      "text": "它们毫无规律地四处乱飞，随后以冲刺攻击撞向你。非常脆弱。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/promenade"
+      ]
+    }
+  ]
+}

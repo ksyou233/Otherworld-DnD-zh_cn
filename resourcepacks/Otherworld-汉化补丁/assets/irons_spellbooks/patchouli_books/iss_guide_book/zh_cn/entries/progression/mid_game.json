@@ -1,0 +1,50 @@
+{
+  "name": "中期",
+  "icon": "irons_spellbooks:scroll_forge",
+  "category": "irons_spellbooks:root",
+  "sortnum": -2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "卷轴撰写台",
+      "text": "当你获得下界级别的资源后，便会解锁一条全新的变强途径：卷轴撰写台。$(br2)卷轴撰写台可使用墨水、纸与核心来撰写法术卷轴。墨水决定稀有度（从而决定等级），核心则决定法术所属的学派。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:scroll_forge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "新的法术书",
+      "text": "此外，中级法术书可以使用下界资源合成。",
+      "recipe": "irons_spellbooks:gold_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:diamond_spell_book",
+      "text": "疣猪皮由疣猪兽掉落。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:magic_cloth",
+      "title": "新材料",
+      "text": "你还应开始用奥术布匹制作更强的护甲。若想获得大量奥术源质，需要专注于掠夺魔法结构。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "惊悚南瓜护甲",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:pumpkin_boots',Count:1b},{id:'irons_spellbooks:pumpkin_leggings',Count:1b},{id:'irons_spellbooks:pumpkin_chestplate',Count:1b},{id:'irons_spellbooks:pumpkin_helmet',Count:1b}],NoBasePlate:1b}"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blank_rune",
+      "title": "稀有材料",
+      "text": "为继续推进，请留意魔法结构中的符文。符文可用来合成更强大的护甲。各学派的法师必定掉落其所属学派的符文。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

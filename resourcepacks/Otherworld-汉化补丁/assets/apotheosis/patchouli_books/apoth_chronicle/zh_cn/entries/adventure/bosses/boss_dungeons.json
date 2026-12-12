@@ -1,0 +1,17 @@
+{
+  "name": "首领地牢",
+  "icon": "minecraft:spawner",
+  "category": "apotheosis:adventure/bosses",
+  "flag": "apotheosis:adventure",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在地底深处的古老洞穴中，隐藏着一些结构，它们蕴藏着词缀那难以估量的力量。要是那份力量能随意取用就好了，可惜它由一位首领看守着。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "地下可以找到几种不同变体的结构，被称为首领地牢。每座地牢都包含一个首领刷怪笼和几个战利品箱。当你靠近刷怪笼时，它就会触发，释放出其中封存的首领。"
+    }
+  ]
+}

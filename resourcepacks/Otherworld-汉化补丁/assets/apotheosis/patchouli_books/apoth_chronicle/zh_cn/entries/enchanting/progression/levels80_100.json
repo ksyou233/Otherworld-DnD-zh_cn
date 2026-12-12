@@ -1,0 +1,32 @@
+{
+  "name": "等级 80 - 100",
+  "icon": "apotheosis:endshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "达到 90 级",
+      "item": "apotheosis:infused_breath",
+      "text": "进入倒数第二阶需要 80 级的附魔台，以及能够获取$(9)龙息$()。$(p)有了这些，你就能制作$(9)灌注龙息$()，它是$(9)末地书架$()的核心材料。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 90 级",
+      "recipe": "apotheosis:endshelf",
+      "recipe2": "apotheosis:pearl_endshelf"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "达到 100 级",
+      "item": "minecraft:dragon_head",
+      "text": "附魔台能达到的最高等级是 100 级，但只有一种书架能提供如此强大的力量。$(p)制作这种书架需要深入末地外岛取得$(9)龙首$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 100 级",
+      "recipe": "apotheosis:draconic_endshelf",
+      "text": "单个$(9)巨龙末地书架$()就能提供足够的原始强度，把附魔台从 90 级提升到 100 级。$(p)不过，它不提供其他属性加成。"
+    }
+  ]
+}

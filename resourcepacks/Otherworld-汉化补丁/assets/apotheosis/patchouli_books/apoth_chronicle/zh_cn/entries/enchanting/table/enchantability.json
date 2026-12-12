@@ -1,0 +1,12 @@
+{
+  "name": "物品附魔能力",
+  "icon": "minecraft:golden_sword",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在原版中，物品的附魔能力会提升你的$(fpower)。$(p)神化将其改为直接提供$(arcana)加成。$(p)$(arcana)会按物品附魔能力的 50% 提升。"
+    }
+  ]
+}

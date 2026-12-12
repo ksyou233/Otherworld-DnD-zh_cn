@@ -1,0 +1,21 @@
+{
+  "name": "防御者",
+  "category": "minecells:mobs",
+  "icon": "minecells:protector_spawn_egg",
+  "advancement": "minecells:book/mobs/protector",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:protector",
+      "title": "防御者",
+      "text": "向附近的怪物射出守护射线，使其在一小段时间内免疫伤害。它本身完全无害。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/promenade"
+      ]
+    }
+  ]
+}

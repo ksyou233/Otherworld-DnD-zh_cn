@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_concierge",
+  "name": "燧石",
+  "category": "minecells:weapons",
+  "icon": "minecells:flint",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:flint"
+      },
+      "text": "一把形似看守者拳套的钝器。蓄力后，你可以向身前送出一道火焰。"
+    }
+  ]
+}

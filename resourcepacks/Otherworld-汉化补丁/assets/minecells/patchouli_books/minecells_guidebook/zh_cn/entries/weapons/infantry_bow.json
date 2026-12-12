@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_15_undead_archers",
+  "name": "步兵短弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:infantry_bow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:infantry_bow"
+      },
+      "text": "若命中的敌人处于近战距离内，这把弓会造成暴击伤害。"
+    }
+  ]
+}

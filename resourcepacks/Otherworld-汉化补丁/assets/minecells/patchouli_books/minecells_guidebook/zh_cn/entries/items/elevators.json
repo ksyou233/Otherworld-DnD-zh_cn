@@ -1,0 +1,113 @@
+{
+  "name": "电梯",
+  "category": "minecells:items",
+  "icon": "minecells:elevator_assembler",
+  "pages": [
+    {
+      "type": "minecells:image_and_text",
+      "image": "minecells:textures/gui/guidebook/images/elevator.png",
+      "text": "在我的细胞中，电梯是一种出色又时髦的垂直移动方式。<br>站在平台上右键即可启动。"
+    },
+    "book.minecells.entries.items.elevator.description1",
+    {
+      "type": "patchouli:multiblock",
+      "name": "组装一台电梯",
+      "multiblock": {
+        "pattern": [
+          [
+            "     ",
+            "  C  ",
+            "     ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "  A  ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "     ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "     ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "     ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "     ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "     ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "  0  ",
+            "  C  ",
+            "     "
+          ],
+          [
+            "     ",
+            "  C  ",
+            "  A P",
+            "  C  ",
+            "     "
+          ],
+          [
+            "SSSSS",
+            "SSSSS",
+            "SSSSS",
+            "SSSSS",
+            "SSSSS"
+          ],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ],
+          [
+            "     ",
+            "     ",
+            "     ",
+            "     ",
+            "     "
+          ]
+        ],
+        "mapping": {
+          "C": "minecraft:chain",
+          "A": "minecells:elevator_assembler",
+          "S": "minecells:putrid_planks",
+          "P": "minecraft:light_weighted_pressure_plate"
+        }
+      },
+      "enable_visualize": false,
+      "text": "在与组装器同一高度发出红石信号，即可呼叫电梯！"
+    }
+  ]
+}

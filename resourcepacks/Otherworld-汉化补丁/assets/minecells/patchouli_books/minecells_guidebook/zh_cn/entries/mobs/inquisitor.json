@@ -1,0 +1,21 @@
+{
+  "name": "审判者",
+  "category": "minecells:mobs",
+  "icon": "minecells:inquisitor_spawn_egg",
+  "advancement": "minecells:book/mobs/inquisitor",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:inquisitor{forDisplay:true}",
+      "title": "审判者",
+      "text": "它们会向敌人投掷魔法球。这些法球可以穿透墙体，对命中的目标造成伤害。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/ramparts"
+      ]
+    }
+  ]
+}

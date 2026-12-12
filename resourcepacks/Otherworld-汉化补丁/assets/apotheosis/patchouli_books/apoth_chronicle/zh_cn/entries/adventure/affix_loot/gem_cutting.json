@@ -1,0 +1,19 @@
+{
+  "name": "宝石切割",
+  "icon": "apotheosis:gem_cutting_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:gem_cutting_table",
+      "text": "$(9)宝石切割台$()用于升级$(l:apotheosis:adventure/affix_loot/gems)宝石$()。$(p)升级一颗宝石需要消耗$(9)宝石粉$()、$(9)珍宝材料$()，以及另一颗相同稀有度的宝石。"
+    },
+    {
+      "title": "升级花费",
+      "type": "patchouli:text",
+      "text": "升级宝石的花费会随其稀有度提高而增加。$(p)更强的宝石需要更多$(9)宝石粉$()和更高阶的$(9)珍宝材料$()。$(p)确切花费会在界面中显示。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "胡桃夹子",
+  "category": "minecells:weapons",
+  "icon": "minecells:nutcracker",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:nutcracker"
+      },
+      "text": "胡桃夹子是一件缓慢而沉重的武器，对处于冻结或眩晕状态的敌人造成额外伤害。"
+    }
+  ]
+}

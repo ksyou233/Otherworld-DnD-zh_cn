@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_concierge",
+  "name": "重型弩弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:heavy_crossbow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:heavy_crossbow"
+      },
+      "text": "重型弩弓是一件缓慢而沉重的武器。<br><br>它会从你的物品栏中装填 3 支箭，然后以短距离锥形向前方散射出多枚小弩箭。<br><br>命中的弩箭越多，造成的伤害越高。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "电鞭",
+  "category": "minecells:weapons",
+  "icon": "minecells:electric_whip",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:electric_whip"
+      },
+      "text": "这条鞭子会电击你前方短距离内的敌人。<br><br>电流可以传导到附近的敌人身上，因此你能聚到的敌人越多，这把武器的效率就越高。"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "name": "魔法学派",
+  "icon": "irons_spellbooks:lightning_bottle",
+  "category": "irons_spellbooks:root",
+  "sortnum": 20,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "概述",
+      "text": "每种法术都归属于一个魔法学派。每个学派都在视觉与功能上围绕同一主题，并且各自拥有一个核心：一件作为合成材料的代表性物品。此外，每个学派都能通过特定的学派装备得到强化，让你既能成为某一学派的强大宗师，也能混搭各系，成为博采众长的通才。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blaze_rod",
+      "title": "炽焰",
+      "text": "炽焰学派以烈焰棒为核心，专注于伤害与持续伤害。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:frozen_bone",
+      "title": "冰霜",
+      "text": "冰霜学派以冰封骨头为核心，专注于伤害与群体控制。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:lightning_bottle",
+      "title": "雷霆",
+      "text": "雷霆学派以雷电瓶为核心，专注于集中的爆发伤害。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:divine_pearl",
+      "title": "神圣",
+      "text": "神圣学派以神圣珍珠为核心，专注于辅助、治疗与强化盟友。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_pearl",
+      "title": "末影",
+      "text": "末影学派以末影珍珠为核心，主题涵盖一切奥术与神秘之物，其法术从伤害到功能再到位移皆有涉猎。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_vial",
+      "title": "猩红",
+      "text": "猩红学派以猩红精华瓶为核心，主题围绕邪恶；在这里你能看到亡灵法术、凋零与血魔法的影子，其法术专注于在造成伤害的同时强化施法者。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:emerald",
+      "title": "唤魔",
+      "text": "唤魔学派以绿宝石为核心，主题围绕魔法诡计与咒唤，涵盖了最广泛的进攻、防御与功能类法术。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:poisonous_potato",
+      "title": "自然",
+      "text": "自然学派以毒马铃薯为核心，专注于对敌人施加减益，并辅以伤害将其了结。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:eldritch_manuscript",
+      "title": "邪术",
+      "text": "邪术学派与其他学派截然不同。它是一种古老而强大的魔法之道，如今几乎已被彻底遗忘；你无法立刻撰写或施放邪术法术。不过，古老邪术手稿的残片仍散落在世界各地，甚至还能借回响碎片之力重新拼合。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:echo_shard",
+      "title": "邪术（续）",
+      "text": "手稿修复后即可消耗，以学会一道邪术法术，并解锁它的撰写与施放。学会之后，回响碎片将作为核心使用。"
+    }
+  ]
+}

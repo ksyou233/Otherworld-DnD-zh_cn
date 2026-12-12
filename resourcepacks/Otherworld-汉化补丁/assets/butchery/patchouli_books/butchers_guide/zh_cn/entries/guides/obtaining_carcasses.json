@@ -1,0 +1,16 @@
+{
+  "name": "获取尸体",
+  "icon": "butchery:pig_carcass",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pig_carcass",
+      "link_recipe": true,
+      "title": "获取尸体",
+      "text": "获取生物尸体相当简单。你只需要一把砍刀（若在配置中允许任意武器或工具掉落尸体则不必）。用砍刀击杀目标生物，它就会掉落尸体，捡起来就行！你可能会觉得行动有些迟缓，为什么呢？尸体其实很轻啊……把尸体带在物品栏里会获得缓慢效果。（可在配置中关闭）"
+    }
+  ]
+}

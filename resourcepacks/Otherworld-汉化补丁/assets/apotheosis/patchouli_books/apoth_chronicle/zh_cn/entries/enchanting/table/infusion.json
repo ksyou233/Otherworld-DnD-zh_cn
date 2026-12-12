@@ -1,0 +1,20 @@
+{
+  "name": "灌注附魔",
+  "icon": "apotheosis:infused_hellshelf",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)灌注附魔$()是一种通过附魔台进行合成的新方法。$(p)每个灌注配方都有单一的物品输入，以及三项属性要求。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每项属性要求通常需要至少达到某个数值，并可选地设有最大值。$(p)灌注附魔只使用第三个槽位，并且允许你超额消耗经验。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要进行灌注附魔，只需把物品放入槽位。$(p)如果你的属性符合要求，第三个槽位就会亮起，点击它即可进行灌注。"
+    }
+  ]
+}

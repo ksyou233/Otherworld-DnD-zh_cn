@@ -1,0 +1,17 @@
+{
+  "name": "拆分",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/anvil",
+  "flag": "apotheosis:enchanting",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)拆分$()是一种全新的铁砧专属魔咒。$(p)拆分铁砧能将带有多重魔咒的附魔书“拆分”成一系列单独的书。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要使用拆分铁砧，先把附魔书丢到世界中，再将铁砧放置成落到书上。$(p)一本锋利 III 加抢夺 II 的书被拆分后，会变成两本书，一本是锋利 III，另一本是抢夺 II。"
+    }
+  ]
+}

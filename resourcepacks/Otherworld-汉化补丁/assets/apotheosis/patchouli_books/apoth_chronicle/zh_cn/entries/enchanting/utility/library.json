@@ -1,0 +1,36 @@
+{
+  "name": "魔咒图书馆",
+  "icon": "apotheosis:library",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "魔咒图书馆是一种用于储存附魔的装置。$(p)只需放入附魔书，书上的每个附魔都会以点数的形式储存。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每个图书馆都有$(6)等级容量$()，代表它能储存的最高附魔等级。$(p)超出的附魔会被销毁。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "点击已储存的附魔会提取该附魔的一级。$(p)Shift 点击已储存的附魔会尽可能多地提取等级。$(p)附魔书会按需生成在输出槽位中。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你也可以在输出槽位放一本书，将附魔附加到书上。$(p)图书馆会记录每个附魔曾经放入过的最高等级，提取时最多只能达到该等级。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:library",
+      "text": "标准$(9)魔咒图书馆$()的$(6)等级容量$()为十六（XVI）。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "apotheosis:ender_library",
+      "link_recipe": true,
+      "text": "$(9)亚历山大图书馆$()的$(6)等级容量$()为三十一（XXXI）。$(p)它无法直接合成，必须通过$(l:apotheosis:enchanting/table/infusion)灌注附魔$()制作。"
+    }
+  ]
+}

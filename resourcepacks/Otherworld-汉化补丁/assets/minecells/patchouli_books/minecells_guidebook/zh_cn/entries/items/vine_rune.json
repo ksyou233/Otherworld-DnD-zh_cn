@@ -1,0 +1,29 @@
+{
+  "name": "符文藤蔓",
+  "category": "minecells:items",
+  "icon": "minecells:vine_rune",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:vine_rune"
+      },
+      "text": "藤蔓符文是一种实用的符文，可用于进入原本隐藏的区域。<br><br>它位于有罪者的大道。只要跟着路牌走，那条路便会径直把你带到符文所在之处。"
+    },
+    {
+      "type": "minecells:image_and_text",
+      "image": "minecells:textures/gui/guidebook/images/runic_vine_plant.png",
+      "text": "对着上图所示的符文藤蔓植株使用藤蔓符文，它会长出一条藤蔓，为你开辟新的探索地点。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/promenade",
+        "# book.minecells.common.grants_access_to",
+        "minecells:dimensions/ramparts",
+        "minecells:dimensions/insufferable_crypt"
+      ]
+    }
+  ]
+}

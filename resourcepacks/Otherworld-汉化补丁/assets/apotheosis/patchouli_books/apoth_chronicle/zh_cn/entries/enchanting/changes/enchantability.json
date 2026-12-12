@@ -1,0 +1,17 @@
+{
+  "name": "附魔能力",
+  "icon": "minecraft:golden_sword",
+  "category": "apotheosis:enchanting/changes",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在原版中，所有没有明确$(l:apotheosis:enchanting/table/enchantability)物品附魔能力$()的物品，默认值为零。$(p)神化将默认值改为一点。$(p)这会带来一个副作用，使某些物品意外地变得可以附魔。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "此调整不会改变已有明确数值的物品的附魔能力。$(p)附魔能力为零的物品永远无法附魔。"
+    }
+  ]
+}

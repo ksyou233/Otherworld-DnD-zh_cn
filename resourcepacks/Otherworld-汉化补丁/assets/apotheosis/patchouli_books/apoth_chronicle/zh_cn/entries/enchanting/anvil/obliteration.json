@@ -1,0 +1,17 @@
+{
+  "name": "分裂",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/anvil",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)分裂$()是另一种全新的铁砧专属魔咒。$(p)分裂铁砧可以将一本恰好只有单一魔咒的附魔书转化为两本附魔书，每本的魔咒等级各降低一级。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "要使用分裂铁砧，先把附魔书丢到世界中，再将铁砧放置成落到书上。$(p)一本锋利 III 的附魔书被分裂后，会变成两本书，每本都是锋利 II。"
+    }
+  ]
+}

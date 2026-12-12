@@ -1,0 +1,33 @@
+{
+  "name": "被囚者的牢房",
+  "category": "minecells:dimensions",
+  "icon": "minecraft:iron_bars",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "minecells:dimension_image",
+      "title0": "book.minecells.entries.dimensions.prison.title0",
+      "title1": "book.minecells.entries.dimensions.prison.title1",
+      "image": "minecells:textures/gui/guidebook/images/prison.png"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "罪犯以及出现任何变异或疾病症状的人，都会被扔进这座牢房。其中一些相对走运、在牢中活下来的家伙，至今仍在此徘徊。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.accessible_from",
+        "minecells:dimensions/overworld",
+        "# book.minecells.common.leads_to",
+        "minecells:dimensions/promenade",
+        "minecells:dimensions/insufferable_crypt",
+        "# book.minecells.categories.mobs",
+        "minecells:mobs/grenadier",
+        "minecells:mobs/leaping_zombie",
+        "minecells:mobs/shieldbearer",
+        "minecells:mobs/undead_archer"
+      ]
+    }
+  ]
+}

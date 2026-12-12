@@ -1,0 +1,14 @@
+{
+  "name": "飞刀",
+  "category": "minecells:weapons",
+  "icon": "minecells:throwing_knife",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:throwing_knife"
+      },
+      "text": "一次性投掷物，会使目标流血。"
+    }
+  ]
+}

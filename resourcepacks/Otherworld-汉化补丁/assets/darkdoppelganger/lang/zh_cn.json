@@ -1,0 +1,22 @@
+{
+  "item.darkdoppelganger.summon_scroll": "召唤卷轴",
+  "item.darkdoppelganger.shadow_orb": "暗影宝珠",
+  "item.darkdoppelganger.elder_necklace": "长老项链",
+  "item.darkdoppelganger.summons_necklace": "召唤师项链",
+  "item.darkdoppelganger.doppelganger_ring": "二重身戒指",
+  "itemGroup.darkdoppelganger.example_tab": "黑暗二重身标签页",
+  "item.darkdoppelganger.summon_scroll.tooltip": "使用后召唤黑暗二重身！",
+  "advancement.kill_dark_doppelganger.title": "黑暗二重身杀手",
+  "advancement.kill_dark_doppelganger.description": "击败了黑暗二重身。奖励正等着你！",
+  "advancement.summon_dark_doppelganger.title": "黑暗二重身苏醒",
+  "advancement.summon_dark_doppelganger.description": "使用召唤卷轴唤出黑暗二重身。",
+  "spell.irons_spellbooks.doppel_portal": "传送门跳跃",
+  "spell.irons_spellbooks.summon_doppel_minion": "召唤召唤物",
+  "spell.darkdoppelganger.summon_doppel_minion": "召唤召唤物",
+  "spell.darkdoppelganger.doppel_portal": "传送门跳跃",
+  "spell.irons_spellbooks.doppel_portal.guide": "穿过在你面前召唤出的传送门，从数个方块之外的另一个传送门出来。",
+  "spell.irons_spellbooks.summon_doppel_minion.guide": "能够从黑暗二重身维度召唤 1 个召唤物与你并肩作战。",
+  "itemGroup.darkdoppelganger.doppelganger_tab": "黑暗二重身",
+  "orb.tooltip1": "让它落下……",
+  "orb.tooltip2": "在末地，它不会就此消散。"
+}

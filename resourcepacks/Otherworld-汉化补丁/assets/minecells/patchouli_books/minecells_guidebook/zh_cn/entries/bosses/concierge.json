@@ -1,0 +1,25 @@
+{
+  "name": "看守者",
+  "category": "minecells:bosses",
+  "icon": "minecells:concierge_respawn_rune",
+  "advancement": "minecells:black_bridge",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:concierge",
+      "title": "看守者",
+      "text": "看守者把守着黑色大桥，不许任何人进出壁垒。他曾是一名堕落的狱卒，职责如今未变，驱动他的却已变成变异疫病的影响。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "起初，他大多在近距离发动攻击，用巨大的拳头将你击退，或开启造成伤害的光环。他还会用拳套释放冲击波，让火焰吞没整座大桥。<br><br>对他造成足够伤害后，他会开始向你跃扑，想用自身的重量压碎你。随着生命值降低，他的攻击会变得更快、更凶猛。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/black_bridge"
+      ]
+    }
+  ]
+}

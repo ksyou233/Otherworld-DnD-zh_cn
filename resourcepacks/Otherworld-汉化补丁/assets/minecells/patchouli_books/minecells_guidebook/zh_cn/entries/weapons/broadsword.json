@@ -1,0 +1,14 @@
+{
+  "name": "大剑",
+  "category": "minecells:weapons",
+  "icon": "minecells:broadsword",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:broadsword"
+      },
+      "text": "一把缓慢而沉重的剑。仅此而已。"
+    }
+  ]
+}

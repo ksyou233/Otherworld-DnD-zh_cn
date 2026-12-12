@@ -1,0 +1,23 @@
+{
+  "name": "不死弓手",
+  "category": "minecells:mobs",
+  "icon": "minecells:undead_archer_spawn_egg",
+  "advancement": "minecells:book/mobs/undead_archer",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:undead_archer",
+      "title": "不死弓手",
+      "text": "只是个普通的弓箭手，如今已是不死之身。它会用弓射击，并尽量与你拉开距离。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/prison",
+        "minecells:dimensions/promenade",
+        "minecells:dimensions/ramparts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "盆",
+  "icon": "butchery:basin",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:basin",
+      "link_recipe": true,
+      "title": "盆",
+      "text": "盆可用于自动收集$(l:butchery:resources/salt)盐$()。使用时必须先把它装满水，约过半个游戏日，水会蒸发并留下盐，可右键取出或用漏斗抽出。盆必须露天放在阳光直射处才能蒸发水分，夜晚或下雨时无法工作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:basinrecipe"
+    }
+  ]
+}

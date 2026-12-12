@@ -1,0 +1,347 @@
+{
+	autofocus_id: "57D96A32A0B39E02"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_2_above_all_else"
+	group: "47B0A784051454EE"
+	hide_quest_until_deps_complete: true
+	icon: "otherworld:life_stone"
+	id: "12C1D8980134491D"
+	images: [
+		{
+			height: 13.0d
+			image: "otherworld:textures/chapter_two.png"
+			rotation: 0.0d
+			width: 24.0d
+			x: -4.0d
+			y: -8.5d
+		}
+		{
+			height: 10.0d
+			image: "realmrpg_quests:textures/screens/quest_book_bg.png"
+			order: 1
+			rotation: 0.0d
+			width: 18.52112676056338d
+			x: -3.5d
+			y: -1.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				""
+				"{image:otherworld:textures/eye_of_the_sunbird.png width:150 height:75 align:center}"
+			]
+			icon: "aether:skyroot_log"
+			id: "34114C30533B804F"
+			subtitle: "光辉的巨鸟&6乌姆武提&r已察觉&b死亡之石&r的气息，正等待你的到来。"
+			tasks: [
+				{
+					icon: "mowzies_cataclysm:sun_eye"
+					id: "2712FC4DFDE80863"
+					observe_type: 5
+					timer: 0L
+					title: "找到&6太阳鸟乌姆武提"
+					to_observe: "mowziesmobs:umvuthi"
+					type: "observation"
+				}
+				{
+					id: "076D0835C3719512"
+					item: "otherworld:death_stone"
+					title: "完成&5第一章&r"
+					type: "item"
+				}
+			]
+			title: "&4第二章&r&0| &f风中低语"
+			x: -9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["34114C30533B804F"]
+			description: [
+				"{image:otherworld:textures/umvuthi.png width:150 height:150 align:center}"
+				""
+				"&7&o“我看见了自天界降下的征兆。一位伟大的冒险者正在前来，手持危险的力量。太阳告诉我，我必须奋战到底。”&r&r"
+			]
+			id: "6B1A8AD318538660"
+			rewards: [
+				{
+					count: 14
+					id: "3F680A386448BEC4"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+				{
+					id: "776430A6FF2474C8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "这头光辉的巨鸟将你的到来视作一场神明设下的试炼。击败它，以证明你有资格踏入天境。"
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				icon: "mowzies_cataclysm:sun_eye"
+				id: "083F1CDB60EC521A"
+				title: "[等级 8+] 太阳鸟乌姆武提"
+				type: "kill"
+				value: 1L
+			}]
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["31A6AF98E1D8D3DD"]
+			description: ["{image:otherworld:textures/valkyrie_queen.png width:150 height:150 align:center}"]
+			id: "57D96A32A0B39E02"
+			rewards: [{
+				id: "23757F6FC05C5734"
+				type: "xp"
+				xp: 350
+			}]
+			subtitle: "一位中立的守护者，随时准备考验自愿前来者的力量。"
+			tasks: [{
+				entity: "aether:valkyrie_queen"
+				icon: "otherworld:valkyrie_essence"
+				id: "7662BDF4DAAC543E"
+				title: "[等级 11] 武神女王"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6DA0B4B50AB2B552"]
+			description: ["{image:otherworld:textures/sun_spirit.png width:150 height:150 align:center}"]
+			id: "5953B71CF3386C4E"
+			rewards: [{
+				id: "7A1412CBD9EE33E2"
+				type: "xp"
+				xp: 350
+			}]
+			subtitle: "纯由太阳能量构成的生命。它炽热的心脏中，蕴含着一份至关重要的精华。"
+			tasks: [{
+				entity: "aether:sun_spirit"
+				icon: "otherworld:solar_essence"
+				id: "303FC14886685892"
+				title: "[等级 10] 烈阳巨灵"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["269857995C4A740F"]
+			description: ["{image:otherworld:textures/aerwhale_king.png width:200 height:100 align:center}"]
+			id: "42BEF5BF97B2408E"
+			rewards: [{
+				id: "7EE58FC73B4B3B0E"
+				type: "xp"
+				xp: 350
+			}]
+			subtitle: "空鲸的威严统治者。一位可畏的守护者。"
+			tasks: [{
+				entity: "lost_aether_content:aerwhale_king"
+				icon: "otherworld:celestial_essence"
+				id: "7029D37C4694751F"
+				title: "[等级 11] 帝王云鲸"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6C3E4B207B640E39"]
+			description: ["{image:otherworld:textures/mutated_aechor_plant.png width:150 height:150 align:center}"]
+			id: "5C467DF1DBF3B6B8"
+			rewards: [{
+				id: "737DD783BC9735D3"
+				type: "xp"
+				xp: 350
+			}]
+			subtitle: "艾科尔植物的畸形变种，出现于一座古代实验室。或许是一次失败的实验？"
+			tasks: [{
+				entity: "ancient_aether:mutated_aechor_plant"
+				icon: "otherworld:blighted_essence"
+				id: "38A107C347C16715"
+				title: "[等级 10] 变异棘刺花"
+				type: "kill"
+				value: 1L
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2E734E0FBDA736DE"]
+			description: [""]
+			icon: "quark:calcite_pillar"
+			id: "38382A131DFA89AC"
+			subtitle: "&7乌姆武提的预言提到，一座&d祭坛&r藏在&6雕像刀刃之下&r、位于&6一座巨型浮空城中央&r。\\n\\n找到它，献上&b祭坛供品&r。"
+			tasks: [{
+				icon: "quark:calcite_pillar"
+				id: "646BD4D134A489DC"
+				structure: "aether_villages:olympic_citadel"
+				title: "找到&b古代浮空城&r，那里供奉着&d生命祭坛&r"
+				type: "structure"
+			}]
+			title: "苍穹之心"
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["38382A131DFA89AC"]
+			description: [""]
+			id: "56E2A2F9BC707683"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "43CD6C611CB1B92A"
+					table_id: 2483304654845151573L
+					type: "choice"
+				}
+				{
+					auto: "invisible"
+					command: "/gamestage add @s chapter_2 true"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:soul_speed"
+								lvl: 7s
+							}]
+						}
+					}
+					id: "76086FAC15617F9B"
+					silent: true
+					title: "解锁角色等级 9+"
+					type: "command"
+				}
+				{
+					id: "57A8E19F6998DF88"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					id: "13FE6BFA08A8A097"
+					item: "legendarysurvivaloverhaul:heart_container"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "在城中找到&6祭坛&r，向它献上你的&b祭坛供品&r。"
+			tasks: [{
+				id: "69009F4C35EC1215"
+				item: "otherworld:life_stone"
+				title: "获得&a生命之石&r"
+				type: "item"
+			}]
+			title: "希望精华"
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5953B71CF3386C4E"
+				"57D96A32A0B39E02"
+				"5C467DF1DBF3B6B8"
+				"42BEF5BF97B2408E"
+			]
+			id: "2E734E0FBDA736DE"
+			subtitle: "将你试炼所得的四份精华合而为一：&e女武神&r、&6太阳&r、&3枯萎&r与&b天界&r。\\n\\n把它们合成为&b祭坛供品&r——象征对生命的掌控。"
+			tasks: [{
+				id: "4F7A0C3B6A05AF9E"
+				item: "otherworld:altar_offering"
+				title: "制作一件&b祭坛供品&r"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4B00965B54105A28"]
+			description: ["{image:otherworld:textures/eye_of_silver.png width:200 height:100 align:center}"]
+			id: "31A6AF98E1D8D3DD"
+			subtitle: "用&7银之眼&r找到它。"
+			tasks: [{
+				icon: "aether:silver_dungeon_key"
+				id: "0A290438448D4239"
+				structure: "aether:silver_dungeon"
+				title: "找到&7白银地牢&r"
+				type: "structure"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4B00965B54105A28"]
+			description: ["{image:otherworld:textures/eye_of_platinum.png width:200 height:100 align:center}"]
+			id: "269857995C4A740F"
+			subtitle: "一座由狂风石筑成的孤塔，俯瞰着浮空群山。\\n\\n用&9白金之眼&r找到它。"
+			tasks: [{
+				icon: "lost_aether_content:platinum_key"
+				id: "515E93DAEF79010E"
+				structure: "lost_aether_content:platinum_dungeon"
+				title: "找到&9铂金地牢&r"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4B00965B54105A28"]
+			description: ["{image:otherworld:textures/eye_of_gold.png width:200 height:100 align:center}"]
+			icon: "aether:gold_dungeon_key"
+			id: "6DA0B4B50AB2B552"
+			subtitle: "一座由地狱火石筑成的焦黑牢狱，为封存其中的能量而被埋入岛屿之下。\\n\\n用&6黄金之眼&r找到它。"
+			tasks: [{
+				icon: "aether:gold_dungeon_key"
+				id: "382F38F4AC7B79BB"
+				structure: "aether:gold_dungeon"
+				title: "找到&6黄金地牢&r"
+				type: "structure"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B00965B54105A28"]
+			description: ["{image:otherworld:textures/eye_of_sentry.png width:200 height:100 align:center}"]
+			id: "6C3E4B207B640E39"
+			subtitle: "一座古老的实验室，满是已被时间遗忘的实验。\\n\\n用&3哨兵之眼&r找到它。"
+			tasks: [{
+				icon: "ancient_aether:laboratory_dungeon_key"
+				id: "261468A3CAF6AA0A"
+				structure: "ancient_aether:sentry_laboratory"
+				title: "找到&3哨兵实验室"
+				type: "structure"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"6B1A8AD318538660"
+				"26D0406B1B0B2B20"
+			]
+			id: "4B00965B54105A28"
+			subtitle: "乌姆武提的日志提到，用&e荧石&r与&b水&r搭起一道传送门。\\n\\n一场天空的试炼正等着你。"
+			tasks: [{
+				dimension: "aether:the_aether"
+				icon: "aether:aether_portal_frame"
+				id: "0050D5621DD9B639"
+				title: "进入&a天境&r"
+				type: "dimension"
+			}]
+			x: -7.5d
+			y: -0.5d
+		}
+	]
+	title: " &a风中低语&r &f|&r (等级 6+)"
+}

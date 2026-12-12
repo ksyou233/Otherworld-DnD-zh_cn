@@ -1,0 +1,21 @@
+{
+  "name": "下水道触手",
+  "category": "minecells:mobs",
+  "icon": "minecells:sewers_tentacle_spawn_egg",
+  "advancement": "minecells:book/mobs/sewers_tentacle",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:sewers_tentacle{forDisplay:true}",
+      "title": "下水道触手",
+      "text": "这些触手大部分时间藏在地底。它们要么钻到你脚下发动突袭，要么横扫一大片。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/insufferable_crypt"
+      ]
+    }
+  ]
+}

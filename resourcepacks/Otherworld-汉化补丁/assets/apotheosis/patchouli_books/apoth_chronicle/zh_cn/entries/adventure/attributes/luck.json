@@ -1,0 +1,17 @@
+{
+  "name": "幸运",
+  "icon": "minecraft:rabbit_foot",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)幸运$()让你变得走运！好吧，也就是说，它提高了你获得更好战利品掉落的可能性。$(p)任何东西都可能提供幸运。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "幸运值可以为负，这会让更好的战利品更难掉落。"
+    }
+  ]
+}

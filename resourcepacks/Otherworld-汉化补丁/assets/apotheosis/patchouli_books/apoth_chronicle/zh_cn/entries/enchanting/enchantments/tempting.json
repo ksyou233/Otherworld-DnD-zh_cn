@@ -1,0 +1,13 @@
+{
+  "name": "引诱",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)引诱$()是一种用于锄的魔咒。$(p)手持带有此魔咒的锄时，所有动物都会跟随你，就如同你手持它们的繁殖物品。"
+    }
+  ]
+}

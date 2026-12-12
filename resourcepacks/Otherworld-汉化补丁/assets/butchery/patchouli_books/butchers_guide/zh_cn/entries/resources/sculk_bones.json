@@ -1,0 +1,16 @@
+{
+  "name": "幽匿骨",
+  "icon": "butchery:sculk_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:sculk_bone",
+      "link_recipe": true,
+      "title": "幽匿骨",
+      "text": "幽匿骨通过屠宰监守者尸体获得。用$(l:butchery:blocks/pestle_and_mortar)研钵与研杵$()可将骨头磨成幽匿骨粉，再用骨粉把草方块转化成幽匿。"
+    }
+  ]
+}

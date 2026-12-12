@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_conjunctivius",
+  "name": "肿胀眼魔的触手",
+  "category": "minecells:weapons",
+  "icon": "minecells:tentacle",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:tentacle"
+      },
+      "text": "触手虽然可以用来抽打敌人，也并非最弱的武器，但它的主要用途并不在于进攻。<br><br>使用这件物品，你可以把自己拉向敌人或地形，从而做出一些疯狂的动作。"
+    }
+  ]
+}

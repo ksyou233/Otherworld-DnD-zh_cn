@@ -1,0 +1,17 @@
+{
+  "name": "岁月学识",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(2)岁月学识$()是一种可应用于剑的极品$(br)魔咒。$(p)击杀生物时，所有掉落物都会转化为经验。$(p)每件物品都值相同数量的经验。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这使得击杀掉落大量物品的生物最为高效。$(p)每件物品提供的经验随魔咒等级提升。$(p)作为预防措施，击杀玩家不会转化其物品。"
+    }
+  ]
+}

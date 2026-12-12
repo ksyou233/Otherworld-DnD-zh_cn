@@ -1,0 +1,49 @@
+{
+  "name": "重铸",
+  "icon": "apotheosis:reforging_table",
+  "category": "apotheosis:adventure/affix_loot",
+  "flag": "apotheosis:adventure",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "借助$(9)珍宝材料$()的原始潜能与$(9)宝石粉$()的多样用途，现在可以为物品重铸出全新的词缀。$(p)重铸并不限于已带有词缀的物品，任何符合条件的物品都可以进行。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:simple_reforging_table",
+      "text": "要开始重铸，请先制作一个$(#5555FF)简易重铸台$()，它可让你重铸至多$(#5555FF)珍贵$()稀有度的物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "输入槽位",
+      "text": "重铸台有三个输入槽位。$(p)中间槽位放置你想要重铸的物品。$(p)左上槽位放置你希望重铸到的稀有度所对应的$(9)珍宝材料$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:sigil_of_rebirth",
+      "title": "输入槽位",
+      "text": "右下槽位放置$(9)新生符石$()，这是重铸过程中使用的特殊燃料物品。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "重铸",
+      "text": "与附魔台类似，重铸时会提供三个选项。$(p)每个选项都代表被重铸物品的一种可能的新形态。$(p)没有任何选项天生比其他选项更强。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "重铸",
+      "text": "每种稀有度都有一个由经验、符石和材料构成的基础花费。额外的选项槽位会收取两倍和三倍的基础花费。$(p)要重铸你的物品，只需点击想要的选项。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:reforging_table",
+      "text": "要重铸$(#BB00BB)史诗$()或更高稀有度的物品，你需要将$(#5555FF)简易重铸台$()升级为$(#BB00BB)重铸台$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "备注",
+      "text": "尚未带有词缀的物品也可以重铸。$(p)物品可以多次重铸。$(p)整合包可以更改花费，或禁止在某些稀有度下重铸。"
+    }
+  ]
+}

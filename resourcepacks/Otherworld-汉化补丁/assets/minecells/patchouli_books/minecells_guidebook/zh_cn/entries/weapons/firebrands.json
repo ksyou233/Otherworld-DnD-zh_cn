@@ -1,0 +1,14 @@
+{
+  "name": "投掷火把",
+  "category": "minecells:weapons",
+  "icon": "minecells:firebrands",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:firebrands"
+      },
+      "text": "一次性投掷物，会点燃命中的敌人与方块。"
+    }
+  ]
+}

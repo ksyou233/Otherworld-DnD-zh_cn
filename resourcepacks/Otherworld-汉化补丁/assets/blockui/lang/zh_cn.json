@@ -1,0 +1,6 @@
+{
+  "blockui.container_gui.client_side_only": "只有在集成服务器（单人游戏，未开放局域网）中游玩时才能看到容器内容。",
+  "blockui.container_gui.empty": "此容器为空。",
+  "blockui.tooltip.item_additional_info": "按住 %s 显示额外信息",
+  "blockui.tooltip.properties": "方块状态属性："
+}

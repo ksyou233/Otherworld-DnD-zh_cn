@@ -1,0 +1,20 @@
+{
+  "name": "绞肉机",
+  "icon": "butchery:meat_grinder",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:meat_grinder",
+      "link_recipe": true,
+      "title": "绞肉机",
+      "text": "绞肉机可用来制作多种食物。首先，它能把牛肉或羊肉绞成肉末，肉末可用于后续配方，也可以直接烤熟食用。另一种食物是香肠，需要更多材料，例如香肠灌装配件、大肠，如果做血肠还需要血液！绞肉机还能把多余的尸体和头颅绞成碎肉。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:meatgrinderrecipe"
+    }
+  ]
+}

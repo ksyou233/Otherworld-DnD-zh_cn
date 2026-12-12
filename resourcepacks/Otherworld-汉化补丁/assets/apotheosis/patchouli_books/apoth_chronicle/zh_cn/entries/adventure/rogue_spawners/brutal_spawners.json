@@ -1,0 +1,17 @@
+{
+  "name": "残暴刷怪笼",
+  "icon": "minecraft:zombie_head",
+  "category": "apotheosis:adventure/rogue_spawners",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "残暴刷怪笼是游荡刷怪笼的一个子类型，会生成比平常更强的生物。$(p)这些生物的生命值、护甲值和伤害都高于其普通同类，并且抗火。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "唯一的好处是，这些刷怪笼在召唤增援前有相当长的延迟。"
+    }
+  ]
+}

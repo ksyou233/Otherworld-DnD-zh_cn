@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_a_leaping_zombie",
+  "name": "血之刃",
+  "category": "minecells:weapons",
+  "icon": "minecells:blood_sword",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:blood_sword"
+      },
+      "text": "血之刃会使敌人流血。若在流血效果已存在时再次施加，其等级会提升。叠至 7 层时，流血层数归零，但会造成一次即时伤害。<br><br>合成此物品所需的瓶装血液，可从有罪者的大道中的尖刺处收集。"
+    }
+  ]
+}

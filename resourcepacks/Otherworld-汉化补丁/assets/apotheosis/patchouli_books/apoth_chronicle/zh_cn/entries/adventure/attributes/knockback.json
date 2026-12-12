@@ -1,0 +1,17 @@
+{
+  "name": "攻击击退力度",
+  "icon": "minecraft:piston",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)攻击击退力度$()是你攻击敌人时将其击退的距离。$(p)每一点都会使被击中的敌人被推开半格。$(p)武器和盾牌可能提供该属性。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "击退附魔提供的加成相当于该属性，但不计入属性上限。"
+    }
+  ]
+}

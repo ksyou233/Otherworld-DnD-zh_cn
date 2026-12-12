@@ -1,0 +1,20 @@
+{
+  "name": "屠夫文书",
+  "icon": "butchery:butchers_papers",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:butchers_papers",
+      "link_recipe": true,
+      "title": "屠夫文书",
+      "text": "屠夫文书是一件用于切换$(l:butchery:blocks/blood_grate)血液格栅$()类型的工具。手持文书右键点击格栅，即可在不同类型间循环切换。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    }
+  ]
+}

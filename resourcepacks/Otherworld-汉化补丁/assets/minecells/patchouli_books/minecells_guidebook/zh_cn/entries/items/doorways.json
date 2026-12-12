@@ -1,0 +1,29 @@
+{
+  "name": "入口",
+  "category": "minecells:items",
+  "icon": "minecells:prison_doorway",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:prison_doorway"
+      },
+      "title": "入口",
+      "text": "入口是进入我的细胞各维度最主要的方式。<br><br>通往被囚者的牢房的入口会随机出现在主世界，也可以被破坏、合成并放置到别处。"
+    },
+    "book.minecells.entries.items.doorway.description1",
+    {
+      "type": "patchouli:text",
+      "title": "提示",
+      "text": "- 手持入口时，提示中会显示：若将它放在脚下，会绑定哪组坐标。它还会说明你是否已经去过它将通往的区域。<br>- 将入口放进合成格即可清除其绑定的坐标。<br>- 将一个已绑定坐标的入口与一个未绑定的入口合成，即可复制这组坐标。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:promenade_dimensional_rune"
+      },
+      "title": "维度符文",
+      "text": "维度符文可用于更改主世界中入口的目的地。<br>首次进入我的细胞的某个维度时，你会获得它，也可以自行合成。<br><br>只有当你要更改的入口，与当初前往该符文所属维度时所用入口的坐标相同，且你已到访过该维度，才能对它使用符文。"
+    }
+  ]
+}

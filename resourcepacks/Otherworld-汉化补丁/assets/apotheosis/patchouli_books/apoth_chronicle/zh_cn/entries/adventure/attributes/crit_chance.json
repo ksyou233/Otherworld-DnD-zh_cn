@@ -1,0 +1,17 @@
+{
+  "name": "暴击率",
+  "icon": "minecraft:netherite_sword",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)暴击率$()是你造成的任何伤害变为暴击的概率。超过 100% 的数值可以让你造成多重暴击。$(p)出现在武器上。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你的暴击造成多少伤害取决于你的$(l:apotheosis:adventure/attributes/crit_damage)暴击伤害$()。"
+    }
+  ]
+}

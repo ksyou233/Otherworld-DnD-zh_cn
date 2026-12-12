@@ -1,0 +1,6 @@
+{
+  "name": "刷怪笼模块",
+  "description": "The Spawner Module allows you to move and modify $(9)Mob Spawners$().",
+  "icon": "minecraft:spawner",
+  "flag": "apotheosis:spawner"
+}

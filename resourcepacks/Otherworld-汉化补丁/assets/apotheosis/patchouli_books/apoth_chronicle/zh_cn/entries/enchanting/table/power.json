@@ -1,0 +1,24 @@
+{
+  "name": "附魔威力",
+  "icon": "minecraft:experience_bottle",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在附魔过程中，你会消耗经验和青金石来为物品附魔。$(p)以此为基础，系统会用一些复杂的公式随机选取魔咒。$(p)本章将解释这一过程。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "首先，我们来讲解魔咒是如何被选中的。$(p)每个魔咒都有一个$(5)威力函数$()，它决定了在何种$(fpower)下可以出现某个特定等级。$(p)收集齐所有可获得的魔咒后，会依据它们的权重随机选出一部分。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(fpower)按照以下步骤计算：$(p)首先，你有一个$(bpower)，也就是你附魔时消耗的等级。$(p)然后，$(quanta)和校准会修正你的$(bpower)，从而得出$(fpower)。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每项属性如何修正$(bpower)的具体细节，可以在$(l:apotheosis:enchanting/table/stats#quanta)$(quanta)和$(l:apotheosis:enchanting/table/stats#rectification)校准$()条目中找到。$(p)通常，更高的$(fpower)能让你获得更高等级的魔咒。"
+    }
+  ]
+}

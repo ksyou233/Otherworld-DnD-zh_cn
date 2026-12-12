@@ -1,0 +1,41 @@
+{
+  "name": "前期",
+  "icon": "irons_spellbooks:inscription_table",
+  "category": "irons_spellbooks:root",
+  "sortnum": -3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "概述",
+      "text": "前期的发展主要依靠探索与搜刮。世界上遍布魔法战利品，尤其是那些散落在各地的新魔法结构。但要小心！每座魔法结构都是某位强大法师的居所，他们可不会善待你。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:scroll",
+      "title": "法术卷轴",
+      "text": "法术卷轴是你初次接触魔法的途径。卷轴可以被消耗，以施放其中封存的法术；不过更好的做法是先把它们留着，等你能通过法术抄写台将法术抄入法术书，之后便可反复使用。 >>>"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "法术抄写台",
+      "text": "要正确使用法术书，你必须借助法术抄写台，用卷轴将法术抄写进去。卷轴放入法术书后仍可取回，但取回时法术会被取消抄写。初学者法术书可以用基础材料合成。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:inscription_table",
+      "recipe2": "irons_spellbooks:copper_spell_book"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_essence",
+      "title": "基础材料",
+      "text": "一些基础材料甚至能零星地在原版结构中找到。$(br2)奥术源质可与皮革护甲结合，合成流浪法师护甲，这是前期获取额外最大法力值的来源。"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "流浪法师护甲",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:wandering_magician_boots',Count:1b},{id:'irons_spellbooks:wandering_magician_leggings',Count:1b},{id:'irons_spellbooks:wandering_magician_chestplate',Count:1b},{id:'irons_spellbooks:wandering_magician_helmet',Count:1b}],NoBasePlate:1b}"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "移动速度",
+  "icon": "minecraft:leather_boots",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你的$(9)移动速度$()表示你相对玩家正常行走速度的快慢。$(p)几乎任何物品都能提供该属性。"
+    }
+  ]
+}

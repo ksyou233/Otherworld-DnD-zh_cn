@@ -1,0 +1,16 @@
+{
+  "name": "女巫套装",
+  "icon": "butchery:witches_clothes_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:witches_clothes_chestplate",
+      "link_recipe": true,
+      "title": "女巫套装",
+      "text": "女巫套装可通过屠宰女巫获得，纯属装饰。可与砍刀或剥皮刀一起放入工作台回收。"
+    }
+  ]
+}

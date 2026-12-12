@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:promenade",
+  "name": "爆炸十字弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:explosive_crossbow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:explosive_crossbow"
+      },
+      "text": "爆炸十字弓射出的弩箭落地时会制造一场小范围却致命的爆炸。<br><br>使用这把武器射击需要爆炸弩箭。"
+    }
+  ]
+}

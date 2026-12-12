@@ -1,0 +1,13 @@
+{
+  "name": "盔甲撕裂",
+  "icon": "attributeslib:textures/mob_effect/sundering.png",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)盔甲撕裂$()让你在攻击时无视目标一定比例的护甲。$(p)$(9)盔甲撕裂$()在$(9)盔甲穿透$()之前生效。"
+    }
+  ]
+}

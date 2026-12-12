@@ -1,0 +1,30 @@
+{
+  "name": "锯",
+  "icon": "butchery:iron_hacksaw",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_hacksaw",
+      "link_recipe": true,
+      "title": "锯",
+      "text": "屠宰某些砍刀无法处理的硬骨头生物（比如铁傀儡）时需要用到锯。用法与砍刀对付普通生物相同：手持锯右键点击尸体。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonehacksawrecipe",
+      "recipe2": "butchery:ironhacksawrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldhacksawrecipe",
+      "recipe2": "butchery:diamondhacksawrecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheritehacksawrecipe"
+    }
+  ]
+}

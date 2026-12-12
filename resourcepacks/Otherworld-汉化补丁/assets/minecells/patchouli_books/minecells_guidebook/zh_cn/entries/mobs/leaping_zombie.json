@@ -1,0 +1,22 @@
+{
+  "name": "跳跃僵尸",
+  "category": "minecells:mobs",
+  "icon": "minecells:leaping_zombie_spawn_egg",
+  "advancement": "minecells:book/mobs/leaping_zombie",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:leaping_zombie",
+      "title": "跳跃僵尸",
+      "text": "一种非常常见的敌人，随时都想朝你扑上来。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/prison",
+        "minecells:dimensions/promenade"
+      ]
+    }
+  ]
+}

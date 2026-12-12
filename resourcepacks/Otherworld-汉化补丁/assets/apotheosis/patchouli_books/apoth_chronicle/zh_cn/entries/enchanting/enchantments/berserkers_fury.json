@@ -1,0 +1,17 @@
+{
+  "name": "狂战士之怒",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(4)狂战士之怒$()是一种可应用于胸甲的腐化魔咒。$(p)使用此魔咒时，若你受到伤害，你会受到额外的伤害，并获得抗性提升、速度和力量效果。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "受到的伤害与药水效果强度取决于魔咒等级。"
+    }
+  ]
+}

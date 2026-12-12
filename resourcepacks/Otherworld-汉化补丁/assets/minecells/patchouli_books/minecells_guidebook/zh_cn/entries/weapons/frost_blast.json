@@ -1,0 +1,14 @@
+{
+  "name": "冰霜爆破",
+  "category": "minecells:weapons",
+  "icon": "minecells:frost_blast",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:frost_blast"
+      },
+      "text": "为冰霜爆破蓄力，可冻结你前方锥形范围内的敌人。被冻结的敌人会停止移动，并在受到伤害或自然解冻前中断攻击。"
+    }
+  ]
+}

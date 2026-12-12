@@ -1,0 +1,13 @@
+{
+  "name": "触及距离",
+  "icon": "minecraft:iron_pickaxe",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "你的$(9)触及距离$()是你能触及物体的最大距离。当你能触及一个物体时，你就可以与它互动；如果它是方块，还可以破坏它。$(p)通常出现在破坏方块的工具上，因为对武器没什么用。"
+    }
+  ]
+}

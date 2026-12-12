@@ -1,0 +1,13 @@
+{
+  "name": "蓄力速度",
+  "icon": "minecraft:bow",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)蓄力速度$()是你蓄力远程武器的速度，相对于原始速度。1 = 100%，2 = 200%，以此类推。$(p)出现在远程武器上。"
+    }
+  ]
+}

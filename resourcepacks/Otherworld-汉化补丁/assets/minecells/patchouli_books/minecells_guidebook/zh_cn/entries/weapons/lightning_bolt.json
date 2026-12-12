@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_10_inquisitors",
+  "name": "闪电光束",
+  "category": "minecells:weapons",
+  "icon": "minecells:lightning_bolt",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:lightning_bolt"
+      },
+      "text": "将闪电光束聚焦于一名敌人，可持续造成伤害并施加电击。<br><br>保持得越久，造成的伤害越高。不过——超过一定时间后，你也会伤到自己。"
+    }
+  ]
+}

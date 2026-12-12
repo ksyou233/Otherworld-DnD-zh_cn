@@ -1,0 +1,17 @@
+{
+  "name": "稳定立足",
+  "icon": "minecraft:enchanted_book",
+  "category": "apotheosis:enchanting/enchantments",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)稳定立足$()是一种靴子魔咒。$(p)它使飞行时的破坏速度惩罚反转。$(p)这包括所有不站在地面上造成的惩罚。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "与$(9)水下速掘$()组合时，你在游泳时也能拥有完整的破坏速度。"
+    }
+  ]
+}

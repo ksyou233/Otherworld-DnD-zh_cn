@@ -1,0 +1,13 @@
+{
+  "name": "冰霜伤害",
+  "icon": "minecraft:blue_ice",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)冰霜伤害$()是附加在近战攻击上的额外魔法伤害。它还会施加一个取决于伤害强度的减速效果。$(p)出现在近战武器上。"
+    }
+  ]
+}

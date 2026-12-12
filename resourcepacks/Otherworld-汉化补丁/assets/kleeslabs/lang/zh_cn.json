@@ -1,0 +1,9 @@
+{
+  "config.kleeslabs.title": "KleeSlabs",
+  "config.kleeslabs.mode": "模式",
+  "config.kleeslabs.mode.tooltip": "控制 KleeSlabs 的触发时机：ALWAYS（总是）、ONLY_WHEN_SNEAKING（仅潜行时）或 ONLY_WHEN_NOT_SNEAKING（仅非潜行时）",
+  "config.kleeslabs.disabledCompat": "禁用的兼容",
+  "config.kleeslabs.disabledCompat.tooltip": "应禁用兼容的模组 ID。",
+  "config.kleeslabs.dumpSlabs": "调试：导出台阶列表",
+  "config.kleeslabs.dumpSlabs.tooltip": "仅供开发用途。设为 true 后，KleeSlabs 会在世界加载时导出名称中包含“slab”的物品列表。"
+}

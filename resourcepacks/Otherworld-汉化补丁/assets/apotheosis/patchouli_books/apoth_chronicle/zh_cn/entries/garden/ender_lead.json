@@ -1,0 +1,18 @@
+{
+  "name": "末影拴绳",
+  "icon": "apotheosis:ender_lead",
+  "category": "apotheosis:garden/garden",
+  "flag": "apotheosis:garden",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "末影拴绳是一种可以捕捉农场动物的物品。$(p)用拴绳左击动物即可捕捉，右击则释放。$(p)农场动物通常指能够繁殖的动物。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:ender_lead",
+      "text": ""
+    }
+  ]
+}

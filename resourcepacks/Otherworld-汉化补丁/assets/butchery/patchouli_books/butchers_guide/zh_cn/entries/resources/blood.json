@@ -1,0 +1,16 @@
+{
+  "name": "血液",
+  "icon": "butchery:blood_bucket",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:blood_bucket",
+      "link_recipe": true,
+      "title": "血液",
+      "text": "血液是你会大量获得的资源。给尸体放血时，在下方放置$(l:butchery:blocks/blood_grate)血液格栅$()即可收集。可用铁桶或玻璃瓶从格栅中取出血液。瓶装血液可用于$(l:butchery:blocks/meat_grinder)绞肉机$()的配方，制作血肠。"
+    }
+  ]
+}

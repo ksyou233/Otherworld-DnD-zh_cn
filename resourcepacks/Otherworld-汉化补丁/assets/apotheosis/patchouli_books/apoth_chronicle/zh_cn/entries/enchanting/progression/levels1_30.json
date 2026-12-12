@@ -1,0 +1,20 @@
+{
+  "name": "等级 1 - 30",
+  "icon": "minecraft:bookshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 30 级",
+      "recipe": "minecraft:bookshelf",
+      "text": "达到 30 级的方式与往常一样，需要十五个书架。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "其他属性",
+      "item": "minecraft:skeleton_skull",
+      "text": "在这个阶段，有几种提升其他属性的基础方法。$(p)你可以用蜡烛提升$(arcana)，用头颅提升$(quanta)，用紫水晶簇提升$(rectification)。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_30_shieldbearers",
+  "name": "鲜血盾",
+  "category": "minecells:weapons",
+  "icon": "minecells:bloodthirsty_shield",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:bloodthirsty_shield"
+      },
+      "text": "招架一次攻击时，鲜血盾会使附近的敌人流血。"
+    }
+  ]
+}

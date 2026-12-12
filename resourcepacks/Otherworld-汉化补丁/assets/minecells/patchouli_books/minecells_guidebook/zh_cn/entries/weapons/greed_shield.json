@@ -1,0 +1,14 @@
+{
+  "name": "贪婪盾",
+  "category": "minecells:weapons",
+  "icon": "minecells:greed_shield",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:greed_shield"
+      },
+      "text": "招架近战攻击时，贪婪盾有几率掉落一些好东西。<br><br>包括：金粒与金锭、铁粒与铁锭、绿宝石，以及钻石！"
+    }
+  ]
+}

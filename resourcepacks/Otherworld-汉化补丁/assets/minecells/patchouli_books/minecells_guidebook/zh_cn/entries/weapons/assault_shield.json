@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:promenade",
+  "name": "突击盾",
+  "category": "minecells:weapons",
+  "icon": "minecells:assault_shield",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:assault_shield"
+      },
+      "text": "开始使用突击盾时，它会将你向前弹射出去，对敌人造成伤害并将其击退。<br><br>由于这个特殊效果，它的冷却时间比其他盾牌更长。"
+    }
+  ]
+}

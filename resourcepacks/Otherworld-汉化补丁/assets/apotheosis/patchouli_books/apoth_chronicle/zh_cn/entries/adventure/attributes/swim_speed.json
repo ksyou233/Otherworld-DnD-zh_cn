@@ -1,0 +1,13 @@
+{
+  "name": "游泳速度",
+  "icon": "minecraft:kelp",
+  "category": "apotheosis:adventure/attributes",
+  "flag": "apotheosis:adventure",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)游泳速度$()是对你实际游泳速度的修正。如果你的游泳速度是 200%，你就会以两倍速度游泳。$(p)只出现在靴子上。"
+    }
+  ]
+}

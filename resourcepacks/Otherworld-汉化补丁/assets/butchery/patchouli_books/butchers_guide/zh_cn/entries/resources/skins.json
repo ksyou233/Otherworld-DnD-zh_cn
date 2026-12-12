@@ -1,0 +1,20 @@
+{
+  "name": "皮毛",
+  "icon": "butchery:cow_skin",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:cow_skin",
+      "link_recipe": true,
+      "title": "皮毛",
+      "text": "皮毛在屠宰尸体时获得。可放到$(l:butchery:blocks/skin_rack)晾皮架$()上加工成皮革。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "河豚刺",
+  "icon": "butchery:pufferfish_spike",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pufferfish_spike",
+      "link_recipe": true,
+      "title": "河豚刺",
+      "text": "河豚刺通过屠宰河豚获得。在酿造台里与粗制的药水一起使用，可酿出中毒药水。"
+    }
+  ]
+}

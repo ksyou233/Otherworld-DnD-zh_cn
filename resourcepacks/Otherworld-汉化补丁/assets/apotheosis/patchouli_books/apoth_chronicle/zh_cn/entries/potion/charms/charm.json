@@ -1,0 +1,28 @@
+{
+  "name": "药水护符",
+  "icon": "apotheosis:potion_charm",
+  "category": "apotheosis:potion/charms",
+  "flag": "apotheosis:potion",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)药水护符$()是一种全新的物品，能让你充分利用药水。$(p)普通的药水需要你一次喝下并立刻用完整个效果，而$(9)药水护符$()可以让你分批使用。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:potion_charm",
+      "title": "药水护符合成",
+      "text": "一枚护符由三瓶同类型的药水和一些烈焰粉制成。$(p)一枚护符的持续时间比三瓶药水加起来还要长。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "使用药水护符",
+      "text": "$(9)药水护符$()只有在启用时才会生效。$(p)手持护符右击即可启用。$(p)启用后的护符会开始发光。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "只要护符处于启用状态并在你的物品栏中，它就会不断消耗耐久来为你施加药水效果。$(p)护符每次只会施加几秒的药水效果。$(p)耐久耗尽时，护符会损坏。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "晾皮架",
+  "icon": "butchery:skin_rack",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:skin_rack",
+      "link_recipe": true,
+      "title": "晾皮架",
+      "text": "晾皮架可用于把动物皮毛加工成皮革。使用时，手持生物皮毛右键点击晾皮架即可放上皮。放好后，用湿海绵、湿破布或水瓶把皮打湿。最后手持盐右键点击湿皮。按顺序完成这些步骤后，等待皮固化即可变成皮革。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:skinrackrecipe"
+    }
+  ]
+}

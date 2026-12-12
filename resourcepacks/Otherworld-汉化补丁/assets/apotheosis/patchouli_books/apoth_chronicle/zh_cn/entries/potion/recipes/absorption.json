@@ -1,0 +1,19 @@
+{
+  "name": "伤害吸收",
+  "icon": "minecraft:textures/mob_effect/absorption.png",
+  "category": "apotheosis:potion/recipes",
+  "flag": "apotheosis:potion",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(9)伤害吸收$()是一种有趣的效果。$(p)每级额外提供 2 颗临时红心。$(p)不过，这些红心在持续时间内不会刷新，因此$(l:apotheosis:potion/charms/charm)药水护符$()更合适。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "酿造配方",
+      "item": "minecraft:golden_apple",
+      "text": "该药水可以用粗制的药水和金苹果酿制。$(p)它可以通过常规材料延长时效、强化等级，或制成喷溅型药水。"
+    }
+  ]
+}

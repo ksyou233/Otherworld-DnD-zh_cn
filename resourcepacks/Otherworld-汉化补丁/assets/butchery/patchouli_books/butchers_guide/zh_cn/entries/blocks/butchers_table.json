@@ -1,0 +1,40 @@
+{
+  "name": "木质屠宰台",
+  "icon": "butchery:oak_butchers_table",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:oak_butchers_table",
+      "link_recipe": true,
+      "title": "木质屠宰台",
+      "text": "木质屠宰台是一种方块，可将放完血的尸体放在上面屠宰。屠宰尸体并不需要屠宰台。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:oakbutcherstablerecipe",
+      "recipe2": "butchery:acaciabutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:birchbutcherstablerecipe",
+      "recipe2": "butchery:crimnsonbutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:darkoakbutcherstablerecipe",
+      "recipe2": "jungle:acaciabutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:mangrovebutcherstablerecipe",
+      "recipe2": "butchery:sprucebutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:warpedbutcherstablerecipe"
+    }
+  ]
+}

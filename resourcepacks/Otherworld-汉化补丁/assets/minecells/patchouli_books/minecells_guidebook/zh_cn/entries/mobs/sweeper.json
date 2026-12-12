@@ -1,0 +1,21 @@
+{
+  "name": "清扫者",
+  "category": "minecells:mobs",
+  "icon": "minecells:sweeper_spawn_egg",
+  "advancement": "minecells:book/mobs/sweeper",
+  "pages": [
+    {
+      "type": "minecells:entity",
+      "entity": "minecells:sweeper",
+      "title": "清扫者",
+      "text": "它手上似乎粘着一块熔化的金属。清扫者能用它朝你的方向扫出一道燃烧的冲击波。"
+    },
+    {
+      "type": "minecells:references",
+      "content": [
+        "# book.minecells.common.found_in",
+        "minecells:dimensions/ramparts"
+      ]
+    }
+  ]
+}

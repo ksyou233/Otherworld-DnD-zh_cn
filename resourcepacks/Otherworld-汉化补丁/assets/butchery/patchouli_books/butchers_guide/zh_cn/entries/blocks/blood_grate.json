@@ -1,0 +1,21 @@
+{
+  "name": "血液格栅",
+  "icon": "butchery:blood_grate",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:blood_grate",
+      "link_recipe": true,
+      "title": "血液格栅",
+      "text": "血液格栅是一种能收集放血尸体所流血液的方块。需要把它放在悬挂尸体的正下方。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bloodgraterecipe",
+      "text": "血液格栅可以切换为支持其他模组的血液。要做到这一点，需要先制作$(l:butchery:items/butchers_papers)屠夫文书$()，做好后直接右键点击血液格栅，即可在受支持模组的血液间循环切换。"
+    }
+  ]
+}

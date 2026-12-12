@@ -1,0 +1,55 @@
+{
+  "name": "附魔属性",
+  "icon": "minecraft:bookshelf",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在神化中，附魔不只取决于等级。$(p)目前共有五种新的附魔属性。$(p)提供附魔属性的方块会在提示中显示它们。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "位阶",
+      "text": "$(eterna)是附魔的主要属性。$(p)每点$(eterna)会使最高附魔等级提升两级。$(p)某些方块能提供的$(eterna)最多只能达到某个上限。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "量子化",
+      "anchor": "quanta",
+      "text": "$(quanta)是一项次级属性。它控制附魔的波动幅度。$(p)附魔时，你有一个$(bpower)，即你用于附魔的等级，然后在所有修正之后得到一个$(fpower)。$(p)$(quanta)是修正过程中的因素之一。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "系统会在$(4)1 - 量子化$()和$(9)1 + 量子化$()之间选取一个数值。$(p)你的$(fpower)等于该数值乘以你的$(bpower)。$(p)更高的$(quanta)值会扩大威力范围，这意味着你的魔咒在$(fpower)上更不稳定。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "阿卡那",
+      "text": "$(arcana)是一项次级属性。它控制稀有度权重，并在达到某些阈值时保证你获得额外的魔咒。$(p)$(arcana)达到 25% 时，你始终至少获得两个魔咒。达到 75% 时，始终获得三个。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "默认情况下，各稀有度的权重如下：$(p)普通：10$(br)罕见：5$(br)珍贵：3$(br)非常珍贵：1$(p)每 10% 的$(arcana)都会改变权重，最终会完全反转。$(p)将鼠标悬停在$(arcana)条上会显示当前权重。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "校准",
+      "anchor": "rectification",
+      "text": "校准是一项三级属性。它直接影响$(quanta)修正的下限。$(p)回想一下，你的$(4)最小威力$()等于$(4)1 - 量子化$()。$(p)有了校准（R）后，你的$(4)最小威力$()等于$(4)1 - (1 - R) * 量子化$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "如果这看起来不太好理解，不用担心。$(p)只需知道校准值越高总是越好。$(p)校准也可能是负数，那总是坏事。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "附魔线索",
+      "text": "魔咒线索是另一种三级属性。$(p)每条线索让你能在预览窗口中多看到一件物品。$(p)当你能看到所有可用附魔时，文字会略有变化。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "你也可以将线索降到零，这样就什么也看不到。"
+    }
+  ]
+}

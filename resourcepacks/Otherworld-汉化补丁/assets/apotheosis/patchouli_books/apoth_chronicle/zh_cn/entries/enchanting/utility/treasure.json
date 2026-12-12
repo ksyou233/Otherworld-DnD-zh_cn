@@ -1,0 +1,19 @@
+{
+  "name": "宝藏附魔",
+  "icon": "apotheosis:treasure_shelf",
+  "category": "apotheosis:enchanting/utility",
+  "flag": "apotheosis:enchanting",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "宝藏附魔是通常无法在附魔台中获得的特殊附魔。$(p)不过，$(9)奥术宝藏深暗书架$()可以解决这个问题。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "apotheosis:treasure_shelf",
+      "title": "奥术宝藏",
+      "text": "将此书架放在有效的槽位后，附魔时就会出现宝藏附魔。$(p)请记住，大多数$(4)诅咒$()都是宝藏附魔。"
+    }
+  ]
+}

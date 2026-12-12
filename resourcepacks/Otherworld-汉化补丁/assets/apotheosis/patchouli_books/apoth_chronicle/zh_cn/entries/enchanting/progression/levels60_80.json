@@ -1,0 +1,43 @@
+{
+  "name": "等级 60 - 80",
+  "icon": "apotheosis:dormant_deepshelf",
+  "category": "apotheosis:enchanting/progression",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 70 级",
+      "recipe": "apotheosis:dormant_deepshelf",
+      "text": "达到 70 级需要 60 级的附魔台，以及能够获取深板岩。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "达到 70 级",
+      "text": "制作出$(9)休眠深暗书架$()后，你需要对它进行灌注。$(p)此灌注配方需要一些额外的方块来达到属性阈值。$(p)完成灌注会得到$(9)深暗书架$()，它能让你达到 70 级。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "达到 75 级",
+      "text": "要达到 75 级，你需要升级深暗书架。$(p)这需要只在$(9)深暗之域$()中才能找到的材料。$(p)$(9)回响碎片$()可以从远古城市中搜刮，$(9)幽匿块$()则可以用精准采集收集。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 75 级",
+      "recipe": "apotheosis:echoing_deepshelf",
+      "recipe2": "apotheosis:soul_touched_deepshelf"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:warden",
+      "title": "达到 80 级",
+      "scale": 0.95,
+      "text": "达到 80 级的最后一步需要击杀$(9)监守者$()，从而能够制作$(9)幽匿书架$()。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "达到 80 级",
+      "recipe": "apotheosis:echoing_sculkshelf",
+      "recipe2": "apotheosis:soul_touched_sculkshelf"
+    }
+  ]
+}

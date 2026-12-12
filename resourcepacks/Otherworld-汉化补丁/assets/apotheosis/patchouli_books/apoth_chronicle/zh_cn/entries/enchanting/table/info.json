@@ -1,0 +1,64 @@
+{
+  "name": "信息菜单",
+  "icon": "apotheosis:textures/gui/book/question_mark.png",
+  "category": "apotheosis:enchanting/table",
+  "flag": "apotheosis:enchanting",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "附魔台有一个实用的界面，可以让你了解有哪些魔咒可获得。$(p)要打开它，把物品放入附魔台，然后点击右上角的问号。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "本章的目的是介绍这个界面，并帮助你熟悉它。$(p)如果你完全理解了它，就不会再对附魔感到困惑。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "槽位选择器",
+      "images": [
+        "apotheosis:textures/gui/book/slot_selector.png"
+      ],
+      "text": "它让你选择要查看哪个附魔槽位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "当前选中的槽位会高亮显示，不可用的槽位则会变灰。$(p)将鼠标悬停在槽位上，会显示等级、$(4)最小威力$()和$(9)最大威力$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "魔咒窗口",
+      "images": [
+        "apotheosis:textures/gui/book/enchantments_window.png"
+      ],
+      "text": "它会显示可获得的魔咒。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "根据当前物品和当前选定的威力等级，会有一定范围的魔咒可供选择。$(p)此窗口会显示每个魔咒、其等级、稀有度以及被选中的概率。$(p)它还会显示哪些魔咒彼此互斥。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "威力滑块",
+      "images": [
+        "apotheosis:textures/gui/book/power_slider.png"
+      ],
+      "text": "它让你更改模拟的威力等级。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "当你选定槽位时，威力滑块会自动选在威力范围正中间的威力等级。$(p)滑块最低只能到当前槽位的$(4)最小威力$()，最高只能到$(9)最大威力$()。"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "稀有度权重",
+      "images": [
+        "apotheosis:textures/gui/book/weights.png"
+      ],
+      "text": "它会显示每个稀有度的权重。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每个魔咒都有稀有度，每种稀有度都有权重。$(p)某个魔咒被选中的概率，等于它自身的权重除以所有可获得魔咒的权重总和。$(p)$(arcana)可以改变稀有度权重。"
+    }
+  ]
+}

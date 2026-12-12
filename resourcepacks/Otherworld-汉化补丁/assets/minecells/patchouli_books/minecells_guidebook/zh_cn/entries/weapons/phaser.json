@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:unlock/kill_15_runners",
+  "name": "位移",
+  "category": "minecells:weapons",
+  "icon": "minecells:phaser",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:phaser"
+      },
+      "text": "使用位移会将你传送到附近一名敌人的身后，并使其短暂眩晕。<br><br>使用位移后的几秒内攻击敌人，你的攻击将造成额外伤害。"
+    }
+  ]
+}

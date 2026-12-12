@@ -1,0 +1,15 @@
+{
+  "advancement": "minecells:ramparts",
+  "name": "猎人长弓",
+  "category": "minecells:weapons",
+  "icon": "minecells:marksmans_bow",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": {
+        "item": "minecells:marksmans_bow"
+      },
+      "text": "猎人长弓会对距离你较远的敌人造成暴击伤害。"
+    }
+  ]
+}
