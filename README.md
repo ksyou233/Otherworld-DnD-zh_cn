@@ -30,15 +30,15 @@ git clone https://github.com/ksyou233/Otherworld-DnD-zh_cn.git
 
 ### 手动安装
 1. 把 `resourcepacks/Otherworld-汉化补丁` 放入实例的 `resourcepacks`，并在「选项 → 资源包」中移到**最右侧**；
-2. 把 `config-patch/config` 覆盖到实例 `config`（先备份）；
+2. 把 `config` 覆盖到实例 `config`（先备份）；
 3. 「选项 → 语言」选择「简体中文（中国大陆）」。
 
 ## 仓库结构
 
 ```
 resourcepacks/Otherworld-汉化补丁/   # 资源包本体（pack.mcmeta + assets/<modid>/lang/zh_cn.json + patchouli_books/.../zh_cn/）
-config-patch/config/ftbquests/     # FTB 任务书汉化（仅文本字段，结构/ID 未变）
-config-patch/config/fancymenu/     # 主菜单按钮文案汉化
+config/ftbquests/     # FTB 任务书汉化（仅文本字段，结构/ID 未变）
+config/fancymenu/     # 主菜单按钮文案汉化
 安装汉化.bat / 安装汉化.ps1          # 一键安装脚本（带备份）
 质量报告.md                         # 翻译流程、自动校验数据、审校修复记录
 验收截图/                           # 实机验证截图

@@ -46,15 +46,19 @@ if (Test-Path $packSrc) {
 }
 
 # 4) 安装 FTB 任务书汉化（覆盖 config）
-$cfgSrc = Join-Path $here "config-patch"
-if (Test-Path $cfgSrc) {
-  $qsrc = Join-Path $cfgSrc "config\ftbquests\quests"
-  $qdst = Join-Path $instance "config\ftbquests\quests"
-  if (Test-Path $qsrc) {
-    New-Item -ItemType Directory -Path $qdst -Force | Out-Null
-    Copy-Item (Join-Path $qsrc "*") $qdst -Recurse -Force
-    Write-Host "FTB 任务书汉化已覆盖（备份见上方目录）" -ForegroundColor Green
-  }
+$qsrc = Join-Path $here "config-patch\config\ftbquests\quests"
+if (-not (Test-Path $qsrc)) { $qsrc = Join-Path $here "config\ftbquests\quests" }
+$qdst = Join-Path $instance "config\ftbquests\quests"
+if (Test-Path $qsrc) {
+  New-Item -ItemType Directory -Path $qdst -Force | Out-Null
+  Copy-Item (Join-Path $qsrc "*") $qdst -Recurse -Force
+  Write-Host "FTB 任务书汉化已覆盖（备份见上方目录）" -ForegroundColor Green
+}
+$fsrc = Join-Path $here "config\fancymenu"
+if (Test-Path $fsrc) {
+  $fdst = Join-Path $instance "config\fancymenu"
+  Copy-Item (Join-Path $fsrc "*") $fdst -Recurse -Force
+  Write-Host "FancyMenu 菜单文案已覆盖" -ForegroundColor Green
 }
 
 # 5) 修改 options.txt：设置语言、启用资源包
